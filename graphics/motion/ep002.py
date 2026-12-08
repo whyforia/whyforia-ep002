@@ -23,7 +23,7 @@ MIN = 1.0      # no flash shots
 CUES = {
     ("a1", 1): "Dan", ("b19", 1): "From", ("b20", 1): "Endless", ("c2", 1): "Two", ("d2", 1): "It's",
     ("d4", 1): "Exhibit", ("d6", 1): "What", ("d7", 1): "Dan", ("d15", 1): "while", ("d17", 1): "But",
-    ("d19", 1): "Now", ("e7", 1): "Young", ("e11", 1): "trust", ("f8", 1): "Fifty-two", ("f11", 1): "Everyone",
+    ("d19", 1): "Now", ("e7", 1): "Young", ("e11", 1): "trust", ("f8", 1): "52", ("f11", 1): "Everyone",
     ("f13", 1): "Together", ("g1", 1): "That", ("g2", 1): "More", ("g5", 1): "And", ("g7", 1): "And",
     ("h8", 1): "every", ("h12", 1): "Ask", ("k1", 1): "Same", ("k4", 1): "Twelve", ("k5", 1): "He",
     ("k16", 1): "And", ("k17", 1): "Two",
@@ -103,30 +103,26 @@ def plan(tl):
     return out
 
 
-def wrap(fn, reframe):
+def wrap(fn, reframe, t_off=0.0, d_all=None):
+    """reframe 0 = the shot as designed. A long single-design line is ONE continuous animation of length
+    d_all; its later pieces are cut-ins: the same action carries on (t_off) from a tighter, shifted frame."""
     from kit02 import vignette
-    if reframe == 0:
-        def plain(ctx, t, d):
-            fn(ctx, t, d)
-            ctx.identity_matrix()
-            ctx.scale(engine.SCALE, engine.SCALE)
-            vignette(ctx)
-        return plain
-    off = {1: (-120, 30), 2: (130, -20), 3: (0, 40)}.get(reframe, (0, 0))
+    off = {0: (0, 0), 1: (-26, 12), 2: (30, -8), 3: (0, 14)}.get(reframe, (0, 0))
+    z0 = 1.0 if reframe == 0 else 1.07
 
-    def reframed(ctx, t, d):
-        # continues the same drawing in time (t offset) from a tighter, shifted frame
+    def shot_fn(ctx, t, d):
         ctx.save()
-        ctx.translate(engine.W / 2, engine.H / 2)
-        z = 1.18 + 0.04 * t / max(d, 0.1)
-        ctx.scale(z, z)
-        ctx.translate(-engine.W / 2 + off[0], -engine.H / 2 + off[1])
-        fn(ctx, t + 4.0 * reframe, d + 4.0 * reframe)
+        if reframe:
+            ctx.translate(engine.W / 2, engine.H / 2)
+            z = z0 + 0.02 * t / max(d, 0.1)
+            ctx.scale(z, z)
+            ctx.translate(-engine.W / 2 + off[0], -engine.H / 2 + off[1])
+        fn(ctx, t + t_off, d_all if d_all else d)
         ctx.restore()
         ctx.identity_matrix()
         ctx.scale(engine.SCALE, engine.SCALE)
         vignette(ctx)
-    return reframed
+    return shot_fn
 
 
 def check(p, tl):
@@ -157,7 +153,16 @@ def check(p, tl):
 def timeline(tl):
     p = plan(tl)
     missing = check(p, tl)
-    return [(x0, x1, wrap(SHOTS[(lid, k)], r), {}) for x0, x1, lid, k, r in p], p, missing
+    # group the pieces of one design: they share one clock
+    span = {}
+    for x0, x1, lid, k, r in p:
+        a, b = span.get((lid, k), (x0, x1))
+        span[(lid, k)] = (min(a, x0), max(b, x1))
+    out = []
+    for x0, x1, lid, k, r in p:
+        a, b = span[(lid, k)]
+        out.append((x0, x1, wrap(SHOTS[(lid, k)], r, x0 - a, b - a), {}))
+    return out, p, missing
 
 
 if __name__ == "__main__":

@@ -861,7 +861,14 @@ def b20(ctx, t, d):
         w, h = 560 * z, 760 * z
         x, y = 960 - w / 2, 560 - h / 2
         rrect(ctx, x - 20 * z, y - 20 * z, w + 40 * z, h + 40 * z, 10 * z)
-        fillstroke(ctx, mix(DUSK, NIGHT, k / 8), 8 * z + 2)
+        if k == 7:
+            fillstroke(ctx, mix(AMBER, NIGHT, 0.3), 8 * z + 2)
+        else:
+            ctx.set_line_width(22 * z + 4)
+            rgba(ctx, mix(DUSK, NIGHT, k / 8))
+            ctx.stroke_preserve()
+            outline(ctx, 5)
+            ctx.stroke()
         cl = ease_in_out(clamp((t - 0.3 - (7 - k) * 0.28) / 0.35))
         if True:
             rrect(ctx, x, y, max(2, w * cl), h, 6 * z)
@@ -2479,7 +2486,7 @@ def planet(ctx, t, x, y, r, col, face_col, label_=None):
     ctx.restore()
 
 
-@shot("f8")
+@shot("f8", 1)
 def f8(ctx, t, d):
     night_sky(ctx, t, hexc("0F0D24"), hexc("2E2A5C"))
     drift = 90 * ease_in_out(clamp(t / d))
@@ -2492,7 +2499,7 @@ def f8(ctx, t, d):
     label(ctx, "Democrats", 1300 + drift, 1006, 44, WHITE, shadow=False, a=k_(t, d * 0.5))
 
 
-@shot("f8", 1)
+@shot("f8")
 def f8a(ctx, t, d):
     bokeh(ctx, t, hexc("1E2247"), hexc("14122A"), 39)
     # a poll: two ballot boxes filling differently
@@ -3587,17 +3594,19 @@ def k17(ctx, t, d):
 
 @shot("k17", 1)
 def k17b(ctx, t, d):
-    with cam(ctx, t, d, 2.4, 2.8, (700, 470), (690, 470)):
+    ctx.save()
+    boxes = skyline(ctx, t, 800, 3, lit=0.3)
+    ctx.restore()
+    wx, wy = [(x, y) for k2, c, r, x, y in boxes if (k2, c, r) == (2, 1, 2)][0]
+    with cam(ctx, t, d, 2.2, 3.0, (wx + 17, wy + 23), (wx + 17, wy + 23)):
         night_sky(ctx, t)
-        boxes = skyline(ctx, t, 800, 3, lit=0.3)
-        for k2, c, r, wx, wy in boxes:
-            if (k2, c, r) == (2, 1, 2):
-                rrect(ctx, wx - 3, wy - 3, 40, 52, 6)
-                fillstroke(ctx, hexc("14122A"), 5)
-                circle(ctx, wx + 17, wy + 23, 52 + 3 * math.sin(t * 4))
-                ctx.set_line_width(4)
-                rgba(ctx, WHITE, 0.8)
-                ctx.stroke()
+        skyline(ctx, t, 800, 3, lit=0.3)
+        rrect(ctx, wx - 3, wy - 3, 40, 52, 6)
+        fillstroke(ctx, hexc("14122A"), 5)
+        circle(ctx, wx + 17, wy + 23, 50 + 3 * math.sin(t * 4))
+        ctx.set_line_width(3)
+        rgba(ctx, WHITE, 0.8)
+        ctx.stroke()
 
 
 @shot("k18")
