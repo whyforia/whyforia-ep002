@@ -1,304 +1,32 @@
 [
   {
-    "id": "a1",
-    "text": "Friday night. Nine forty-seven. Dan is twenty-four, and he's alone with his phone.",
+    "id": "b5",
+    "text": "The fake men matched with zero point six percent of the people they liked.",
     "ok": false,
     "tries": [
       {
-        "seed": 11,
+        "seed": 29,
         "ok": false,
-        "dur_s": 5.47,
-        "words_heard": 0.667,
-        "heard": "Friday night 9 47 Dan is 24 and he's alone with his phone",
-        "gen_s": 3.7
+        "dur_s": 4.0,
+        "words_heard": 0.714,
+        "heard": "The fake men matched with 0.6% of the people they liked.",
+        "gen_s": 5.5
       },
       {
-        "seed": 111,
+        "seed": 129,
         "ok": false,
-        "dur_s": 5.07,
-        "words_heard": 0.667,
-        "heard": "Friday night 9 47 Dan is 24 and he's alone with his phone",
-        "gen_s": 3.5
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 5.2,
-        "words_heard": 0.667,
-        "heard": "Friday night 9 47 Dan is 24 and he's alone with his phone",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "a9",
-    "text": "Stay for all six. Because at the end, one of them does something terrifying.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.4,
-        "words_heard": 1.0,
-        "heard": "Stay for all six because at the end one of them does something terrifying",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "b8",
-    "text": "So Dan swipes for an hour, and gets one match. She never replies.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.4,
-        "words_heard": 1.0,
-        "heard": "So, Dan swipes for an hour and gets one match.  She never replies.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "b16",
-    "text": "Modern dating is a desert for men, and a swamp for women.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.53,
-        "words_heard": 1.0,
-        "heard": "Modern dating is a desert for men, and a swamp for women.",
-        "gen_s": 2.9
-      }
-    ]
-  },
-  {
-    "id": "c1",
-    "text": "Number two. Fine. Forget the app. Just ask someone to dinner. Simple.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 5.13,
-        "words_heard": 0.833,
-        "heard": "2. Fine. Forget the app. Just ask someone to dinner. Simple.",
-        "gen_s": 3.5
-      },
-      {
-        "seed": 111,
-        "ok": true,
-        "dur_s": 5.0,
-        "words_heard": 1.0,
-        "heard": "Number two fine forget the app just ask someone to dinner simple",
-        "gen_s": 3.9
-      }
-    ]
-  },
-  {
-    "id": "c9",
-    "text": "So money isn't really what stops them. It's the step that comes before the bill.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "So money isn't really what stops them, it's the step that comes before the bill.",
-        "gen_s": 3.3
-      }
-    ]
-  },
-  {
-    "id": "d7",
-    "text": "The jury needs four seconds. Guilty. Dan goes back to his laptop.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "The jury needs four seconds. Guilty. Dan goes back to his laptop.",
-        "gen_s": 3.3
-      }
-    ]
-  },
-  {
-    "id": "d15",
-    "text": "Scientists scanned people who had just been dumped, while they looked at photos of their ex.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.13,
-        "words_heard": 1.0,
-        "heard": "Scientists scanned people who had just been dumped, while they looked at photos of their ex.",
-        "gen_s": 3.4
-      }
-    ]
-  },
-  {
-    "id": "d23",
-    "text": "Remember that jury, by the way. We'll be seeing them again.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.0,
-        "words_heard": 1.0,
-        "heard": "Remember that jury, by the way. We'll be seeing them again.",
-        "gen_s": 2.6
-      }
-    ]
-  },
-  {
-    "id": "e8",
-    "text": "Now it's thirty-five minutes. The practice field quietly emptied.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 3.53,
-        "words_heard": 0.8,
-        "heard": "Now it's 35 minutes. The practice field quietly emptied.",
-        "gen_s": 2.7
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 3.73,
-        "words_heard": 0.8,
-        "heard": "Now it's 35 minutes. The practice field quietly emptied.",
-        "gen_s": 2.9
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 3.87,
-        "words_heard": 0.8,
-        "heard": "Now it's 35 minutes. The practice field quietly emptied.",
-        "gen_s": 2.9
-      }
-    ]
-  },
-  {
-    "id": "f3",
-    "text": "You're too short. You're too broke. You're a wallet with legs. Give up.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
         "dur_s": 4.2,
-        "words_heard": 1.0,
-        "heard": "You're too short. You're too broke. You're a wallet with legs.  Give up!",
-        "gen_s": 3.0
-      }
-    ]
-  },
-  {
-    "id": "f11",
-    "text": "One comment nailed it. The extremes shout the loudest. Everyone in the middle is just tired.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.47,
-        "words_heard": 1.0,
-        "heard": "One comment nailed it the extremes shout the loudest everyone in the middle is just tired",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "g5",
-    "text": "The cost figures come from banks. And almost all of this is American. Hold it loosely.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.2,
-        "words_heard": 1.0,
-        "heard": "The cost figures come from banks, and almost all of this is American.  Hold it loosely.",
-        "gen_s": 3.5
-      }
-    ]
-  },
-  {
-    "id": "h4",
-    "text": "It's called the spotlight effect. The audience in your head is mostly empty seats.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "It's called the spotlight effect.  The audience in your head is mostly empty seats.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "h12",
-    "text": "Thank the barista by name. Ask what someone's reading. Then walk away.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.33,
-        "words_heard": 1.0,
-        "heard": "Thank the barista by name. Ask what someone's reading, then walk away.",
-        "gen_s": 3.1
-      }
-    ]
-  },
-  {
-    "id": "k6",
-    "text": "Five steps. It feels like five hundred.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 2.8,
-        "words_heard": 0.571,
-        "heard": "5 steps. It feels like 500.",
-        "gen_s": 2.5
+        "words_heard": 0.714,
+        "heard": "The fake men matched with 0.6% of the people they liked.",
+        "gen_s": 4.2
       },
       {
-        "seed": 111,
-        "ok": true,
-        "dur_s": 2.53,
-        "words_heard": 0.857,
-        "heard": "Five steps. It feels like 500.",
-        "gen_s": 2.4
-      }
-    ]
-  },
-  {
-    "id": "k14",
-    "text": "They stopped because it got expensive. In money. In courage. In reputation.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 6.27,
-        "words_heard": 1.0,
-        "heard": "They stopped because it got expensive, in money, in courage, in reputation.",
-        "gen_s": 3.9
+        "seed": 229,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.714,
+        "heard": "The fake men matched with 0.6% of the people they liked.",
+        "gen_s": 4.1
       }
     ]
   }
