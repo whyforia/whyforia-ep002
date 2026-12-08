@@ -6,7 +6,7 @@ on:
     inputs:
       voice:
         description: "folder on the voice-tests branch with <id>.wav per line"
-        default: "lines/ep002-v2"
+        default: "lines/ep002-v1"
 permissions:
   contents: write
 jobs:

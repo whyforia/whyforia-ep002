@@ -1,4 +1,4 @@
-"""Whyforia ep. 001 mix: narrator lines + the original score (score.py), tension all the way through.
+"""Whyforia ep. 002 mix: narrator lines + a few short, quiet music moments from score.py.
 
 Usage: python3 sound/ep002/ep002_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
   voice_dir has <id>.wav per line (tts-lines output). --words adds per-word times (faster-whisper) to the
@@ -26,13 +26,12 @@ IDS = [l["id"] for l in LINES]
 GAP = 0.42
 SECTION_GAP = 1.4
 GAPS = {
-    "a1": 0.6, "a2": 0.7, "a3": 1.8, "a5": 0.9, "a6": 0.9, "a7": 0.5, "a8": 1.4, "a9": 0.6,
-    "b9": 0.6, "c4a": 1.0, "c16": 1.0, "c22": 0.9, "c23": 1.0, "c30": 0.6, "c31": 2.0,
-    "d6": 0.7, "d9": 0.6, "d17": 1.0, "d24": 0.8, "d25": 1.8,
-    "e7": 0.8, "e8": 0.8, "e10": 1.0, "e13": 1.0, "e21": 1.2, "e22": 3.4,
-    "f6": 0.9, "f11": 1.4, "f17": 0.8, "f17c": 1.2, "f21": 1.4, "f22": 1.2, "f23": 1.4,
-    "f25": 0.8, "f26": 2.4, "f27": 1.4, "f28": 2.0, "f30": 1.0, "f31": 3.6,
-    "g6": 1.2, "g8": 1.2, "g13": 0.8, "g15": 0.8, "g16": 1.1,
+    "a3": 0.9, "a7": 0.7, "a9": 1.3, "b2": 0.7, "b8": 0.8, "b17": 0.9, "b23": 1.1,
+    "c2": 0.8, "c9": 0.8, "c10": 1.7, "d2": 0.8, "d3": 0.9, "d7": 1.1, "d13": 1.0, "d17": 0.8, "d21": 0.8, "d23": 1.4,
+    "e4": 0.7, "e10": 0.8, "e12": 0.9, "e13": 1.3, "f7": 0.9, "f10": 0.7, "f14": 1.4,
+    "g1": 0.7, "g8": 1.4, "h1": 0.7, "h4": 0.8, "h7": 0.7, "h10": 0.8, "h14": 1.5,
+    "k1": 0.7, "k2": 0.7, "k4": 1.3, "k5": 0.7, "k6": 1.0, "k7": 1.2, "k8": 1.8, "k9": 1.0, "k11": 1.5, "k12": 0.9,
+    "k14": 0.9, "k16": 1.5, "k17": 1.1,
 }
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 6.0        # after the last word
@@ -42,13 +41,14 @@ TAIL = 6.0        # after the last word
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a1", "a3", dict(hum=.55)),                 # the quiet world of 2035
-    ("e3", "e7", dict(hum=.5, pulse=.35)),       # Agent-4 arrives, a slow heartbeat
-    ("f12", "f14", dict(warm=.45)),              # "life has never been better" (ironic warmth)
-    ("f26", "f28", dict(hum=.6)),                # the ending
-    ("g16", "g17", dict(warm=.35)),              # out
+    ("a1", "a3", dict(warm=.5)),                 # Friday night, two lit windows
+    ("d3", "d7", dict(hum=.45, pulse=.4)),       # the courtroom in Dan's head: a slow heartbeat
+    ("d13", "d13", dict(warm=.4)),               # two people, three metres apart
+    ("k2", "k8", dict(pulse=.5, hum=.3)),        # Friday again: the heartbeat returns, stops when she looks up
+    ("k16", "k18", dict(warm=.5)),               # out
 ]
-BOOMS = ["e22", "f27"]                           # two low hits, nothing else
+BOOMS = ["d7", "k4"]                             # the verdict; the empty chairs
+WHOOSH = ["b1", "c1", "d1", "e1", "f1", "g1", "h1", "k1"]   # a soft air move under each chapter stamp
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5
 PULSE_BPM = 64
@@ -105,6 +105,11 @@ for lid in BOOMS:
     i = max(0, int((start_of[lid] - 0.05) * SR))
     m = min(len(sh), N - i)
     music[i:i + m] += sh[:m] * 0.6
+for lid in WHOOSH:
+    sh = S.whoosh()
+    i = max(0, int((start_of[lid] - 0.35) * SR))
+    m = min(len(sh), N - i)
+    music[i:i + m] += sh[:m] * 0.35
 print("music moments:", ", ".join(f"{a:.0f}-{b:.0f}s" for a, b in spans), f"= {sum(b - a for a, b in spans):.0f} s of {total:.0f} s")
 
 # ------------------------------------------------------------------ duck the music under the voice

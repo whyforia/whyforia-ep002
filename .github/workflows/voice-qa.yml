@@ -4,7 +4,7 @@ on:
     inputs:
       dir:
         description: "folder on voice-tests with <id>.wav"
-        default: lines/ep002-v2
+        default: lines/ep002-v1
       lines:
         default: sound/ep002/ep002_lines.json
       only:
