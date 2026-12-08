@@ -1,0 +1,314 @@
+[
+  {
+    "id": "a7",
+    "text": "So nobody quit love. Something broke between wanting it and doing it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "So nobody quit love something broke between wanting it and doing it",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "That's roughly one match for every hundred and seventy likes.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.7,
+        "heard": "That's roughly one match for every 170 likes.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.7,
+        "heard": "That's roughly one match for every 170 likes.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.7,
+        "heard": "That's roughly one match for every 170 likes.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "text": "And more than half of women said the flood of messages simply overwhelmed them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And more than half of women said the flood of messages simply overwhelmed them.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "b22",
+    "text": "Seventy-nine percent of Gen Zee users say the apps have burned them out.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.714,
+        "heard": "79% of Gen Z users say the apps have burned them out.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.93,
+        "words_heard": 0.714,
+        "heard": "79% of Gen Z users say the apps have burned them out.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.714,
+        "heard": "79% of Gen Z users say the apps have burned them out.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "One comment stayed with me. When am I supposed to date? I have three jobs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "One comment stayed with me. When am I supposed to date? I have three jobs",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "The prosecution asks what happens if she says no. Out loud. In front of everyone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "The prosecution asks what happens if she says no, out loud, in front of everyone.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "text": "Two people, three metres apart, each hoping the other one is braver.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Two people, three metres apart, each hoping the other one is braver.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "d21",
+    "text": "Three words that punish one thing. Letting somebody see you try.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Three words that punish one thing.  Letting somebody see you try.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "For the Baby Boomers, it was seventy-eight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.75,
+        "heard": "For the baby boomers, it was 78.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.75,
+        "heard": "For the baby boomers, it was 78.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.75,
+        "heard": "For the Baby Boomers, it was 78.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "Number five. While nobody was practising, the phone was teaching.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.8,
+        "heard": "5. While nobody was practising, the phone was teaching.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 0.9,
+        "heard": "Number five while nobody was practicing the phone was teaching",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "Among Gen Zee men, it's about a third. No generation has a wider gap.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.929,
+        "heard": "Among Gen Z men, it's about a third.  No generation has a wider gap.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "On Hinge, ninety percent say they want it.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.75,
+        "heard": "On hinge, 90% say they want it.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.75,
+        "heard": "On hinge, 90% say they want it.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.75,
+        "heard": "On hinge, 90% say they want it.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "Exhibit one. Psychologists made students wear an embarrassing T-shirt into a crowded room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 0.929,
+        "heard": "Exhibit 1. Psychologists made students wear an embarrassing t-shirt into a crowded room.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "h10",
+    "text": "By the end, they expected less rejection, and felt more able to talk. It lasted.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "By the end, they expected less rejection and felt more able to talk. It lasted.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "k4",
+    "text": "But this time, Dan looks at the jury. Twelve empty chairs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "But this time Dan looks at the jury, twelve empty chairs.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "k12",
+    "text": "Nobody liked that because he won. They liked it because he played.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "Nobody liked that because he won.  They liked it because he played.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
