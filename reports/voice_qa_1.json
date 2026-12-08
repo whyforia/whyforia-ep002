@@ -1,0 +1,2208 @@
+[
+ {
+  "id": "a1",
+  "text": "Friday night. Nine forty-seven. Dan is twenty-four, and he's alone with his phone.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.74,
+  "heard": {
+   "large-v3": "friday night nine forty seven dan is twenty four and he's alone with his phone",
+   "medium.en": "friday night nine forty seven dan is twenty four and he's alone with his phone"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Two streets away, Maya is twenty-four, and she's alone with hers.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "two streets away maya is twenty four and she's alone with hers",
+   "medium.en": "two streets away maya is twenty four and she's alone with hers"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "They want exactly the same thing. Neither of them will get it tonight.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "they want exactly the same thing neither of them will get it tonight",
+   "medium.en": "they want exactly the same thing neither of them will get it tonight"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "You've seen the headlines. Gen Zee stopped dating. Gen Zee gave up on love.",
+  "dur": 4.6,
+  "both_missed": [
+   "zee",
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "you've seen the headlines gen z stopped dating gen z gave up on love",
+   "medium.en": "you've seen the headlines gen z stopped dating gen z gave up on love"
+  },
+  "ok": false
+ },
+ {
+  "id": "a5",
+  "text": "The first part is true. Only one young adult in three is actively dating.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "the first part is true only one young adult in three is actively dating",
+   "medium.en": "the first part is true only one young adult in three is actively dating"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "The second part is a lie. Eighty-six percent of them still expect to marry.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "the second part is a lie eighty six percent of them still expect to marry",
+   "medium.en": "the second part is a lie eighty six percent of them still expect to marry"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "So nobody quit love. Something broke between wanting it and doing it.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "so nobody quit love something broke between wanting it and doing it",
+   "medium.en": "so nobody quit love something broke between wanting it and doing it"
+  },
+  "ok": true
+ },
+ {
+  "id": "a8",
+  "text": "Six things, actually. And every one of them is waiting for Dan and Maya.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "six things actually and every one of them is waiting for dan and maya",
+   "medium.en": "six things actually and every one of them is waiting for dan and maya"
+  },
+  "ok": true
+ },
+ {
+  "id": "a9",
+  "text": "Stay for all six. Because at the end, one of them does something terrifying.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "stay for all six because at the end one of them does something terrifying",
+   "medium.en": "stay for all six because at the end one of them does something terrifying"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "Number one. The app. Dan opens it the way you'd open a fridge.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "number one the app dan opens it the way you'd open a fridge",
+   "medium.en": "number one the app dan opens it the way you'd open a fridge"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "Now cross the street. Maya wakes up to fifty-three new messages.",
+  "dur": 4.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "now cross the street maya wakes up to fifty three new messages",
+   "medium.en": "now cross the street maya wakes up to fifty three new messages"
+  },
+  "ok": true
+ },
+ {
+  "id": "b11",
+  "text": "Forty of them just say hey. Six are things nobody asked to see.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.12,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "forty of them just say hey six are things nobody asked to see",
+   "medium.en": "forty of them just say hey six are things nobody asked to see"
+  },
+  "ok": false
+ },
+ {
+  "id": "b12",
+  "text": "That isn't a joke. Pew asked young women on dating apps about explicit messages.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "that isn't a joke pew asked young women on dating apps about explicit messages",
+   "medium.en": "that isn't a joke pew asked young women on dating apps about explicit messages"
+  },
+  "ok": true
+ },
+ {
+  "id": "b13",
+  "text": "Fifty-seven percent had been sent one they never asked for.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "fifty seven percent had been sent one they never asked for",
+   "medium.en": "fifty seven percent had been sent one they never asked for"
+  },
+  "ok": true
+ },
+ {
+  "id": "b14",
+  "text": "And more than half of women said the flood of messages simply overwhelmed them.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "and more than half of women said the flood of messages simply overwhelmed them",
+   "medium.en": "and more than half of women said the flood of messages simply overwhelmed them"
+  },
+  "ok": true
+ },
+ {
+  "id": "b15",
+  "text": "One commenter explained it better than any study I've read.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "one commenter explained it better than any study i've read",
+   "medium.en": "one commenter explained it better than any study i've read"
+  },
+  "ok": true
+ },
+ {
+  "id": "b16",
+  "text": "Modern dating is a desert for men, and a swamp for women.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "modern dating is a desert for men and a swamp for women",
+   "medium.en": "modern dating is a desert for men and a swamp for women"
+  },
+  "ok": true
+ },
+ {
+  "id": "b17",
+  "text": "Both of them are dying of thirst. Both want the same glass of clean water.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.63,
+  "heard": {
+   "large-v3": "both of them are dying of thirst both want the same glass of clean water",
+   "medium.en": "both of them are dying of thirst both want the same glass of clean water"
+  },
+  "ok": true
+ },
+ {
+  "id": "b18",
+  "text": "And the app has one more trick. The more faces you see, the pickier you get.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "and the app has one more trick the more faces you see the pickier you get",
+   "medium.en": "and the app has one more trick the more faces you see the pickier you get"
+  },
+  "ok": true
+ },
+ {
+  "id": "b19",
+  "text": "Dutch psychologists measured it. From the first profile to the last, acceptance fell twenty-seven percent.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.45,
+  "heard": {
+   "large-v3": "dutch psychologists measured it from the first profile to the last acceptance fell twenty seven percent",
+   "medium.en": "dutch psychologists measured it from the first profile to the last acceptance fell twenty seven percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "Not hungry. Just hoping something new has appeared.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "not hungry just hoping something new has appeared",
+   "medium.en": "not hungry just hoping something new has appeared"
+  },
+  "ok": true
+ },
+ {
+  "id": "b20",
+  "text": "They called it the rejection mind-set. Endless choice doesn't open you up. It closes you.",
+  "dur": 5.67,
+  "both_missed": [
+   "mind",
+   "set"
+  ],
+  "extra_both": [
+   "mindset"
+  ],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "they called it the rejection mindset endless choice doesn't open you up it closes you",
+   "medium.en": "they called it the rejection mindset endless choice doesn't open you up it closes you"
+  },
+  "ok": false
+ },
+ {
+  "id": "b21",
+  "text": "There's always someone better, one swipe away. So nobody chooses anybody.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "there's always someone better one swipe away so nobody chooses anybody",
+   "medium.en": "there's always someone better one swipe away so nobody chooses anybody"
+  },
+  "ok": true
+ },
+ {
+  "id": "b22",
+  "text": "Seventy-nine percent of Gen Zee users say the apps have burned them out.",
+  "dur": 4.2,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "seventy nine percent of gen z users say the apps have burned them out",
+   "medium.en": "seventy nine percent of gen z users say the apps have burned them out"
+  },
+  "ok": false
+ },
+ {
+  "id": "b23",
+  "text": "So Dan deletes it. So does Maya. For the third time this year.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "so dan deletes it so does maya for the third time this year",
+   "medium.en": "so dan deletes it so does maya for the third time this year"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "He swipes right on almost everyone. Most men do. It's a numbers game.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.87,
+  "heard": {
+   "large-v3": "he swipes right on almost everyone most men do it's a numbers game",
+   "medium.en": "he swipes right on almost everyone most men do it's a numbers game"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "So here are the numbers. Researchers built fake profiles, and liked everyone nearby.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.47,
+  "heard": {
+   "large-v3": "so here are the numbers researchers built fake profiles and liked everyone nearby",
+   "medium.en": "so here are the numbers research has built fake profiles and liked everyone nearby"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "The fake men matched with zero point six percent of the people they liked.",
+  "dur": 3.87,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "the fake men matched with zero six percent of the people they liked",
+   "medium.en": "the fake men matched with zero six percent of the people they liked"
+  },
+  "ok": false
+ },
+ {
+  "id": "b6",
+  "text": "That's roughly one match for every hundred and seventy likes.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [
+   "one"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "that's roughly one match for every one hundred and seventy likes",
+   "medium.en": "that's roughly one match for every one hundred and seventy likes"
+  },
+  "ok": false
+ },
+ {
+  "id": "b7",
+  "text": "The fake women? Ten and a half percent. About seventeen times more.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "the fake women ten and a half percent about seventeen times more",
+   "medium.en": "the fake women ten and a half percent about seventeen times more"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "So Dan swipes for an hour, and gets one match. She never replies.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "so dan swipes for an hour and gets one match she never replies",
+   "medium.en": "so dan swipes for an hour and gets one match she never replies"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "Sixty-four percent of men on these apps say the silence made them feel insecure.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "sixty four percent of men on these apps say the silence made them feel insecure",
+   "medium.en": "sixty four percent of men on these apps say the silence made them feel insecure"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "Number two. Fine. Forget the app. Just ask someone to dinner. Simple.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.4,
+  "heard": {
+   "large-v3": "number two fine forget the app just ask someone to dinner simple",
+   "medium.en": "number two fine forget the app just ask someone to dinner simple"
+  },
+  "ok": true
+ },
+ {
+  "id": "c10",
+  "text": "You have to ask.",
+  "dur": 1.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "you have to ask",
+   "medium.en": "you have to ask"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "A bank asked Gen Zee what one date costs them now. Two hundred and five dollars.",
+  "dur": 4.93,
+  "both_missed": [
+   "zee",
+   "dollars"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": false,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "a bank asked gen z what onedate costs them now two hundred and five",
+   "medium.en": "a bank asks gen z what one date costs them now two hundred and five"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "For a single evening, with a stranger you may never see again.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "for a single evening with a stranger you may never see again",
+   "medium.en": "for a single evening with a stranger you may never see again"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "Half of Gen Zee say dating now gets in the way of their financial goals.",
+  "dur": 3.87,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "half of gen z say dating now gets in the way of their financial goals",
+   "medium.en": "half of gen z say dating now gets in the way of their financial goals"
+  },
+  "ok": false
+ },
+ {
+  "id": "c5",
+  "text": "In a national survey of young singles, money was the number one barrier.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "in a national survey of young singles money was the number one barrier",
+   "medium.en": "in a national survey of young singles money was the number one barrier"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "Another bank found most of Gen Zee spend nothing on dating at all. Zero.",
+  "dur": 4.73,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "another bank found most of gen z spend nothing on dating at all zero",
+   "medium.en": "another bank found most of gen z spend nothing on dating at all zero"
+  },
+  "ok": false
+ },
+ {
+  "id": "c7",
+  "text": "One comment stayed with me. When am I supposed to date? I have three jobs.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "one comment stayed with me when am i supposed to date i have three jobs",
+   "medium.en": "one comment stayed with me when am i supposed to date i have three jobs"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "But here's the strange part. A walk is free. A coffee is four dollars.",
+  "dur": 4.4,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "but here's the strange part a walk is free a coffee is four",
+   "medium.en": "but here's the strange part a walk is free a coffee is four"
+  },
+  "ok": false
+ },
+ {
+  "id": "c9",
+  "text": "So money isn't really what stops them. It's the step that comes before the bill.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "so money isn't really what stops them it's the step that comes before the bill",
+   "medium.en": "so money isn't really what stops them it's the step that comes before the bill"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Number three. Tuesday afternoon, a coffee shop. Dan looks up from his laptop.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.44,
+  "heard": {
+   "large-v3": "number three tuesday afternoon a coffee shop dan looks up from his laptop",
+   "medium.en": "three tuesday afternoon a coffee shop dan looks up from his laptop"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "And here is what Dan can't see. Maya noticed him too.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "and here is what dan can't see maya noticed him too",
+   "medium.en": "and here is what dan can't see maya noticed him too"
+  },
+  "ok": true
+ },
+ {
+  "id": "d11",
+  "text": "She saw the sticker on his laptop. It's her favourite band.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "she saw the sticker on his laptop it's her favourite band",
+   "medium.en": "she saw the sticker on his laptop it's her favourite band"
+  },
+  "ok": true
+ },
+ {
+  "id": "d12",
+  "text": "She said nothing either. Fifty-seven percent hide how they feel, afraid it's a turn-off.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "she said nothing either fifty seven percent hide how they feel afraid it's a turn off",
+   "medium.en": "she said nothing either fifty seven percent hide how they feel afraid it's a turn off"
+  },
+  "ok": true
+ },
+ {
+  "id": "d13",
+  "text": "Two people, three metres apart, each hoping the other one is braver.",
+  "dur": 3.87,
+  "both_missed": [
+   "metres"
+  ],
+  "extra_both": [
+   "meters"
+  ],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "two people three meters apart each hoping the other one is braver",
+   "medium.en": "two people three meters apart each hoping the other one is braver"
+  },
+  "ok": false
+ },
+ {
+  "id": "d14",
+  "text": "Why is one small no so frightening? Because your brain doesn't file it under small.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "why is one small no so frightening because your brain doesn't file it under small",
+   "medium.en": "why is one small nose so frightening because your brain doesn't file it under small"
+  },
+  "ok": true
+ },
+ {
+  "id": "d15",
+  "text": "Scientists scanned people who had just been dumped, while they looked at photos of their ex.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "scientists scanned people who had just been dumped while they looked at photos of their ex",
+   "medium.en": "scientists scanned people who had just been dumped while they looked at photos of their ex"
+  },
+  "ok": true
+ },
+ {
+  "id": "d16",
+  "text": "The regions that lit up also respond to physical pain. Like a burn on the arm.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "the regions that lit up also respond to physical pain like a burn on the arm",
+   "medium.en": "the regions that lit up also respond to physical pain like a burn on the arm"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17",
+  "text": "Researchers still argue about how literal that is. But you already know it hurts.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.13,
+  "heard": {
+   "large-v3": "researchers still argue about how literal that is but you already know it hurts",
+   "medium.en": "researchers still argue about how literal that is but you already know it hurts"
+  },
+  "ok": true
+ },
+ {
+  "id": "d18",
+  "text": "And this generation got something no generation had before. An audience.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.1,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "and this generation got something no generation had before an audience",
+   "medium.en": "and this generation got something no generation had before an audience"
+  },
+  "ok": false
+ },
+ {
+  "id": "d19",
+  "text": "A clumsy hello used to vanish. Now it can be a screenshot in a group chat.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "a clumsy hello used to vanish now it can be a screenshot in a group chat",
+   "medium.en": "a clumsy hello used to vanish now it can be a screenshot in a group chat"
+  },
+  "ok": false
+ },
+ {
+  "id": "d2",
+  "text": "She's by the window, reading a book he loves. It's Maya. He doesn't know that yet.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "she's by the window reading a book he loves it's maya he doesn't know that yet",
+   "medium.en": "she's by the window reading a book he loves it's maya he doesn't know that yet"
+  },
+  "ok": true
+ },
+ {
+  "id": "d20",
+  "text": "There's even a vocabulary for it. Cringe. Simp. The ick.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "there's even a vocabulary for it cringe simp the ick",
+   "medium.en": "there's even a vocabulary for it cringe simp the ick"
+  },
+  "ok": true
+ },
+ {
+  "id": "d21",
+  "text": "Three words that punish one thing. Letting somebody see you try.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "three words that punish one thing letting somebody see you try",
+   "medium.en": "three words that punish one thing letting somebody see you try"
+  },
+  "ok": true
+ },
+ {
+  "id": "d22",
+  "text": "So the safest move is no move. And millions of people are making it.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "so the safest move is no move and millions of people are making it",
+   "medium.en": "so the safest move is no move and millions of people are making it"
+  },
+  "ok": true
+ },
+ {
+  "id": "d23",
+  "text": "Remember that jury, by the way. We'll be seeing them again.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "remember that jury by the way we'll be seeing them again",
+   "medium.en": "remember that jury by the way we'll be seeing them again"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "And inside Dan's head, a courtroom opens.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "and inside dan's head a courtroom opens",
+   "medium.en": "and inside dan's head a courtroom opens"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "Exhibit A. She's wearing headphones. Exhibit B. She came here to be left alone.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "exhibit a she's wearing headphones exhibit b she came here to be left alone",
+   "medium.en": "exhibit a she's wearing headphones exhibit b she came here to be left alone"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "The prosecution asks what happens if she says no. Out loud. In front of everyone.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "the prosecution asks what happens if she says no out loud in front of everyone",
+   "medium.en": "the prosecution asks what happens if she says no out loud in front of everyone"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "What if she thinks he's a creep? What if somebody films it?",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "what if she thinks he's a creep what if somebody films it",
+   "medium.en": "what if she thinks he's a creep what if somebody films it"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "The jury needs four seconds. Guilty. Dan goes back to his laptop.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "the jury needs four seconds guilty dan goes back to his laptop",
+   "medium.en": "the jury needs four seconds guilty dan goes back to his laptop"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "He isn't unusual. Only one young adult in four feels confident approaching someone they like.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "he isn't unusual only one young adult in four feels confident approaching someone they like",
+   "medium.en": "he isn't unusual only one young adult in four feels confident approaching someone they like"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "On Hinge, fifty-six percent of Gen Zee say fear of rejection stopped them going after someone.",
+  "dur": 5.07,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "on hinge fifty six percent of gen z say fear of rejection stopped them going after someone",
+   "medium.en": "on hinge fifty six percent of gen z say fear of rejection stopped them going after someone"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "Number four. Nobody ever told Dan and Maya that this is a skill.",
+  "dur": 4.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "number four nobody ever told dan and maya that this is a skill",
+   "medium.en": "number four nobody ever told dan and maya that this is a skill"
+  },
+  "ok": true
+ },
+ {
+  "id": "e10",
+  "text": "He could edit every sentence. In a coffee shop, there is no backspace.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "he could edit every sentence in a coffee shop there is no backspace",
+   "medium.en": "he could edit every sentence in a coffee shop there is no backspace"
+  },
+  "ok": true
+ },
+ {
+  "id": "e11",
+  "text": "Today, only about a third of young adults trust themselves to read the signals on a date.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.45,
+  "heard": {
+   "large-v3": "today only about a third of young adults trust themselves to read the signals on a date",
+   "medium.en": "today only about a third of young adults trust themselves to read the signals on a date"
+  },
+  "ok": true
+ },
+ {
+  "id": "e12",
+  "text": "They aren't broken. They're beginners, being graded like experts.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.18,
+  "heard": {
+   "large-v3": "they aren't broken they're beginners being graded like experts",
+   "medium.en": "they aren't broken they're beginners being graded like experts"
+  },
+  "ok": true
+ },
+ {
+  "id": "e13",
+  "text": "That's four. The fifth is why they're starting to resent each other.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "that's four the fifth is why they're starting to resent each other",
+   "medium.en": "that's four the fifth is why they're starting to resent each other"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "And skills need practice. Their parents got years of it, without noticing.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "and skills need practice their parents got years of it without noticing",
+   "medium.en": "and skills need practice their parents got years of it without noticing"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "In the nineteen eighties, about eighty-five percent of high school seniors went on dates.",
+  "dur": 4.6,
+  "both_missed": [
+   "nineteen",
+   "eighties"
+  ],
+  "extra_both": [
+   "s"
+  ],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "in the s about eighty five percent of high school seniors went on dates",
+   "medium.en": "in the s about eighty five percent of high school seniors went on dates"
+  },
+  "ok": false
+ },
+ {
+  "id": "e4",
+  "text": "By twenty twenty-four, it was forty-six. Nearly cut in half.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.24,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "by twenty twenty four it was forty six nearly cut in half",
+   "medium.en": "by twenty twenty four it was forty six nearly cut in half"
+  },
+  "ok": false
+ },
+ {
+  "id": "e5",
+  "text": "Only fifty-six percent of Gen Zee had a boyfriend or girlfriend as teenagers.",
+  "dur": 5.07,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.76,
+  "heard": {
+   "large-v3": "only fifty six percent of gen z had a boyfriend or girlfriend as teenagers",
+   "medium.en": "only fifty six percent of gen z had a boyfriend or girlfriend as teenagers"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6",
+  "text": "For the Baby Boomers, it was seventy-eight.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "for the baby boomers it was seventy eight",
+   "medium.en": "for the baby boomers it was seventy eight"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "And it wasn't only dating. Young people used to hang out for an hour a day.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "and it wasn't only dating young people used to hang out for an hour a day",
+   "medium.en": "and it wasn't only dating young people used to hang out for an hour a day"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "Now it's thirty-five minutes. The practice field quietly emptied.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "now it's thirty five minutes the practice field quietly emptied",
+   "medium.en": "now it's thirty five minutes the practice field quietly emptied"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "Dan's first crush happened in a chat window. Type. Delete. Type. Delete. Send.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.12,
+  "heard": {
+   "large-v3": "dan's first crush happened in a chat window type delete type delete send",
+   "medium.en": "dan's first crush happened in a chat window type delete type delete send"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "Number five. While nobody was practising, the phone was teaching.",
+  "dur": 3.93,
+  "both_missed": [
+   "practising"
+  ],
+  "extra_both": [
+   "practicing"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "number five while nobody was practicing the phone was teaching",
+   "medium.en": "number five while nobody was practicing the phone was teaching"
+  },
+  "ok": false
+ },
+ {
+  "id": "f10",
+  "text": "I'm not here to say who's right. I'm saying they've stopped hearing each other.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "i'm not here to say who's right i'm saying they've stopped hearing each other",
+   "medium.en": "i'm not here to say who's right i'm saying they've stopped hearing each other"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11",
+  "text": "One comment nailed it. The extremes shout the loudest. Everyone in the middle is just tired.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "one comment nailed it the extremes shout the loudest everyone in the middle is just tired",
+   "medium.en": "one comment nailed it the extremes shout the loudest everyone in the middle is just tired"
+  },
+  "ok": true
+ },
+ {
+  "id": "f12",
+  "text": "And when two people do get close, there's a word for what happens. Situationship.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.26,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "and when two people do get close there's a word for what happens situationship",
+   "medium.en": "and when two people do get close there's a word for what happens situationship"
+  },
+  "ok": false
+ },
+ {
+  "id": "f13",
+  "text": "Half of adults under thirty-five have been in one. Together, sort of. Committed, not really.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.7,
+  "heard": {
+   "large-v3": "half of adults under thirty five have been in one together sort of committed not really",
+   "medium.en": "half of adults under thirty five have been in one together sort of committed not really"
+  },
+  "ok": true
+ },
+ {
+  "id": "f14",
+  "text": "All the risk of caring. None of the safety of being chosen.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "all the risk of caring none of the safety of being chosen",
+   "medium.en": "all the risk of caring none of the safety of being chosen"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "Dan's feed has a lesson for him. Women only want the top ten percent.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "dan's feed has a lesson for him women only want the top ten percent",
+   "medium.en": "dan's feed has a lesson for him women only want the top ten percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "You're too short. You're too broke. You're a wallet with legs. Give up.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": true,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "you're too short you're too broke you're a wallet with legs give up",
+   "medium.en": "you're too short you're too broke you're a wallet with legs give up"
+  },
+  "ok": false
+ },
+ {
+  "id": "f4",
+  "text": "Maya's feed has a lesson too. Men are a risk. Here are forty red flags.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "maya's feed has a lesson too men are a risk here are forty red flags",
+   "medium.en": "myers feed has a lesson too men are a risk here are forty red flags"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "Protect your peace. You don't need anyone. Leave him on read.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "protect your peace you don't need anyone leave him on read",
+   "medium.en": "protect your peace you don't need anyone leave him on read"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "Neither feed is trying to help. Each one is trying to keep them watching.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "neither feed is trying to help each one is trying to keep them watching",
+   "medium.en": "neither feed is trying to help each one is trying to keep them watching"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "And fear is very, very watchable.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.1,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "and fear is very very watchable",
+   "medium.en": "and fear is very very watchable"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "You can see the split in the polls. Fifty-two percent of Gen Zee women call themselves Democrats.",
+  "dur": 5.33,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "you can see the split in the polls fifty two percent of gen z women call themselves democrats",
+   "medium.en": "you can see the split in the polls fifty two percent of gen z women call themselves democrats"
+  },
+  "ok": false
+ },
+ {
+  "id": "f9",
+  "text": "Among Gen Zee men, it's about a third. No generation has a wider gap.",
+  "dur": 4.4,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "among gen z men it's about a third no generation has a wider gap",
+   "medium.en": "among gen z men it's about a third no generation has a wider gap"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1",
+  "text": "Number six is the headline itself. Gen Zee doesn't want love. That one is simply false.",
+  "dur": 5.0,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "number six is the headline itself gen z doesn't want love that one is simply false",
+   "medium.en": "number six is the headline itself gen z doesn't want love that one is simply false"
+  },
+  "ok": false
+ },
+ {
+  "id": "g2",
+  "text": "Eighty percent of Gen Zee believe they will find true love. More than any other generation.",
+  "dur": 5.47,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "eighty percent of gen z believe they will find true love more than any other generation",
+   "medium.en": "eighty percent of gen z believe they will find true love more than any other generation"
+  },
+  "ok": false
+ },
+ {
+  "id": "g3",
+  "text": "On Hinge, ninety percent say they want it.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 2.67,
+  "heard": {
+   "large-v3": "on hinge ninety percent say they want it",
+   "medium.en": "on hinge ninety percent say they want it"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "A fair warning. Those two numbers come from companies that sell dating apps.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "a fair warning those two numbers come from companies that sell dating apps",
+   "medium.en": "a fair warning those two numbers come from companies that sell dating apps"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "The cost figures come from banks. And almost all of this is American. Hold it loosely.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "the cost figures come from banks and almost all of this is american hold it loosely",
+   "medium.en": "the cost figures come from banks and almost all of this is american hold it loosely"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "But the independent surveys point the same way. The wanting never dropped.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "but the independent surveys point the same way the wanting never dropped",
+   "medium.en": "but the independent surveys point the same way the wanting never dropped"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "Only the doing did. And just fifty-five percent say they even feel ready.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "only the doing did and just fifty five percent say they even feel ready",
+   "medium.en": "only the doing did and just fifty five percent say they even feel ready"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "Ready. As if love were an exam you could fail in public.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "ready as if love were an exam you could fail in public",
+   "medium.en": "ready as if love were an exam you could fail in public"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "So what would get Dan across that room? Not confidence. Evidence.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "so what would get dan across that room not confidence evidence",
+   "medium.en": "so what would get down across that room not confidence evidence"
+  },
+  "ok": true
+ },
+ {
+  "id": "h10",
+  "text": "By the end, they expected less rejection, and felt more able to talk. It lasted.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.18,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "by the end they expected less rejection and felt more able to talk it lasted",
+   "medium.en": "by the end they expected less rejection and felt more able to talk it lasted"
+  },
+  "ok": false
+ },
+ {
+  "id": "h11",
+  "text": "No trick. No pick-up line. Just practice. Tiny, and with nothing at stake.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "no trick no pickup line just practice tiny and with nothing at stake",
+   "medium.en": "no trick no pick up line just practice tiny and with nothing at stake"
+  },
+  "ok": true
+ },
+ {
+  "id": "h12",
+  "text": "Thank the barista by name. Ask what someone's reading. Then walk away.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "thank the barista by name ask what someone's reading then walk away",
+   "medium.en": "thank the barista by name ask what someone's reading then walk away"
+  },
+  "ok": true
+ },
+ {
+  "id": "h13",
+  "text": "And the date itself? A walk costs nothing. Nobody ever fell in love with a bill.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "and the date itself a walk costs nothing nobody ever fell in love with a bill",
+   "medium.en": "and the date itself a walk costs nothing nobody ever fell in love with a bill"
+  },
+  "ok": true
+ },
+ {
+  "id": "h14",
+  "text": "The most liked advice I found was six words. Make friends first. Let it grow.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "the most liked advice i found was six words make friends first let it grow",
+   "medium.en": "the most liked advice i found was six words make friends first let it grow"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1b",
+  "text": "That courtroom never heard the defence. So here it is.",
+  "dur": 3.53,
+  "both_missed": [
+   "defence"
+  ],
+  "extra_both": [
+   "defense"
+  ],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "that courtroom never heard the defense so here it is",
+   "medium.en": "that courtroom never heard the defense so here it is"
+  },
+  "ok": false
+ },
+ {
+  "id": "h2",
+  "text": "Exhibit one. Psychologists made students wear an embarrassing T-shirt into a crowded room.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.28,
+  "heard": {
+   "large-v3": "exhibit one psychologists made students wear an embarrassing t shirt into a crowded room",
+   "medium.en": "exhibit one psychologists made students wear an embarrassing t shirt into a crowded room"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "The students guessed that half the room noticed. Fewer than a quarter did.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "the students guessed that half the room noticed fewer than a quarter did",
+   "medium.en": "the students guessed that half the room noticed fewer than a quarter did"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "It's called the spotlight effect. The audience in your head is mostly empty seats.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "it's called the spotlight effect the audience in your head is mostly empty seats",
+   "medium.en": "it's called the spotlight effect the audience in your head is mostly empty seats"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "Exhibit two. Strangers talked for a few minutes, then secretly rated each other.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "exhibit two strangers talked for a few minutes then secretly raided each other",
+   "medium.en": "exhibit two strangers talked for a few minutes then secretly rated each other"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "Almost everyone guessed too low. People liked them more than they thought.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "almost everyone guessed too low people liked them more than they thought",
+   "medium.en": "almost everyone guessed too low people liked them more than they thought"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7",
+  "text": "That one is called the liking gap. It showed up in study after study.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.39,
+  "heard": {
+   "large-v3": "that one is called the liking gap it showed up in study after study",
+   "medium.en": "that one is called the liking gap it showed up in study after study"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8",
+  "text": "Exhibit three, and the best one. Students were sent to talk to strangers, every day, for a week.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "exhibit three and the best one students were sent to talk to strangers every day for a week",
+   "medium.en": "exhibit three and the best one students were sent to talk to strangers every day for a week"
+  },
+  "ok": false
+ },
+ {
+  "id": "h9",
+  "text": "It worked like a scavenger hunt. Find someone with great shoes. Tell them.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "it worked like a scavenger hunt find someone with great shoes tell them",
+   "medium.en": "it worked like a scavenger hunt find someone with great shoes tell them"
+  },
+  "ok": true
+ },
+ {
+  "id": "k1",
+  "text": "Friday again. Same coffee shop. Same window. Same book, nearly finished now.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.57,
+  "heard": {
+   "large-v3": "friday again same coffee shop same window same book nearly finished now",
+   "medium.en": "friday again same coffee shop same window same book nearly finished now"
+  },
+  "ok": true
+ },
+ {
+  "id": "k10",
+  "text": "Because under a video about all of this, one comment had two thousand likes.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.13,
+  "heard": {
+   "large-v3": "because under a video about all of this one comment had two thousand likes",
+   "medium.en": "because under a video about all of this one comment had two zero likes"
+  },
+  "ok": true
+ },
+ {
+  "id": "k11",
+  "text": "I got rejected today. But at least I asked her out.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "i got rejected today but at least i asked her out",
+   "medium.en": "i got rejected today but at least i asked her out"
+  },
+  "ok": true
+ },
+ {
+  "id": "k12",
+  "text": "Nobody liked that because he won. They liked it because he played.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "nobody liked that because he won they liked it because he played",
+   "medium.en": "nobody liked that because he won they liked it because he played"
+  },
+  "ok": true
+ },
+ {
+  "id": "k13",
+  "text": "Gen Zee didn't stop dating because they stopped caring.",
+  "dur": 3.13,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "gen z didn't stop dating because they stopped caring",
+   "medium.en": "gen z didn't stop dating because they stopped caring"
+  },
+  "ok": false
+ },
+ {
+  "id": "k14",
+  "text": "They stopped because it got expensive. In money. In courage. In reputation.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 1.91,
+  "heard": {
+   "large-v3": "they stopped because it got expensive in money in courage in reputation",
+   "medium.en": "they stopped because it got expensive in money in courage in reputation"
+  },
+  "ok": true
+ },
+ {
+  "id": "k15",
+  "text": "The way back was never going to be an app.",
+  "dur": 2.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.05,
+  "heard": {
+   "large-v3": "the way back was never going to be an app",
+   "medium.en": "the way back was never going to be an app"
+  },
+  "ok": true
+ },
+ {
+  "id": "k16",
+  "text": "It's five awkward seconds. And then whatever happens next.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.37,
+  "heard": {
+   "large-v3": "it's five awkward seconds and then whatever happens next",
+   "medium.en": "it's five awkward seconds and then whatever happens next"
+  },
+  "ok": true
+ },
+ {
+  "id": "k17",
+  "text": "Friday night. Nine forty-seven. Two streets away, one window is dark.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.57,
+  "heard": {
+   "large-v3": "friday night nine forty seven two streets away one window is dark",
+   "medium.en": "friday night nine forty seven two streets away one window is dark"
+  },
+  "ok": true
+ },
+ {
+  "id": "k18",
+  "text": "Dan isn't home.",
+  "dur": 1.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "dan isn't home",
+   "medium.en": "dan isn't home"
+  },
+  "ok": false
+ },
+ {
+  "id": "k2",
+  "text": "Dan sees her. And right on time, the courtroom opens.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "dan sees her and right on time the courtroom opens",
+   "medium.en": "dan sees her and right on time the courtroom opens"
+  },
+  "ok": true
+ },
+ {
+  "id": "k3",
+  "text": "Exhibit A. Headphones. Exhibit B. What if she says no?",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": true,
+  "wps": 2.38,
+  "heard": {
+   "large-v3": "exhibit a headphones exhibit b what if she says no",
+   "medium.en": "exhibit a headphones exhibit b what if she says no"
+  },
+  "ok": false
+ },
+ {
+  "id": "k4",
+  "text": "But this time, Dan looks at the jury. Twelve empty chairs.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "but this time dan looks at the jury twelve empty chairs",
+   "medium.en": "but this time dan looks at the jury twelve empty chairs"
+  },
+  "ok": true
+ },
+ {
+  "id": "k5",
+  "text": "He closes the laptop. He stands up. His heart is doing something ridiculous.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "he closes the laptop he stands up his heart is doing something ridiculous",
+   "medium.en": "he closes the laptop he stands up his heart is doing something ridiculous"
+  },
+  "ok": true
+ },
+ {
+  "id": "k6",
+  "text": "Five steps. It feels like five hundred.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "five steps it feels like five hundred",
+   "medium.en": "five steps it feels like five hundred"
+  },
+  "ok": true
+ },
+ {
+  "id": "k7",
+  "text": "Hi. Sorry. Is that book as good as everyone says?",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "hi sorry is that book as good as everyone says",
+   "medium.en": "hi sorry is that book as good as everyone says"
+  },
+  "ok": true
+ },
+ {
+  "id": "k8",
+  "text": "Maya takes off her headphones.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "maya takes off her headphones",
+   "medium.en": "maya takes off her headphones"
+  },
+  "ok": true
+ },
+ {
+  "id": "k9",
+  "text": "I'm not going to tell you what she said.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.96,
+  "heard": {
+   "large-v3": "i'm not going to tell you what she said",
+   "medium.en": "i'm not going to tell you what she said"
+  },
+  "ok": true
+ }
+]
