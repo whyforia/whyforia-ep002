@@ -1,0 +1,305 @@
+[
+  {
+    "id": "a2",
+    "text": "Two streets away, Maya is twenty-four, and she's alone with hers.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.833,
+        "heard": "Two streets away, Maya is 24, and she's alone with hers.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.833,
+        "heard": "Two streets away, Maya is 24, and she's alone with hers.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.833,
+        "heard": "Two streets away, Maya is 24, and she's alone with hers.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "Number one. The app. Dan opens it the way you'd open a fridge.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Number one, the app. Dan opens it the way you'd open a fridge.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "Sixty-four percent of men on these apps say the silence made them feel insecure.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.8,
+        "heard": "64% of men on these apps say the silence made them feel insecure.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.8,
+        "heard": "64% of men on these apps say the silence made them feel insecure.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.8,
+        "heard": "64% of men on these apps say, the silence made them feel insecure.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "text": "Both of them are dying of thirst. Both want the same glass of clean water.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "Both of them are dying of thirst. Both want the same glass of clean water.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "A bank asked Gen Zee what one date costs them now. Two hundred and five dollars.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.625,
+        "heard": "A bank asked Gen Z what one date costs them now. $205.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.562,
+        "heard": "A bank asked Gen Z what one day costs them now.  $205.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.625,
+        "heard": "A bank asked Gen Z what one date costs them now. $205",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "text": "You have to ask.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "You have to ask.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "He isn't unusual. Only one young adult in four feels confident approaching someone they like.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "He isn't unusual. Only one young adult in four feels confident approaching someone they like.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "text": "The regions that lit up also respond to physical pain. Like a burn on the arm.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "The regions that lit up also respond to physical pain, like a burn on the arm.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "Number four. Nobody ever told Dan and Maya that this is a skill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "Number four nobody ever told Dan and Maya that this is a skill",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "Dan's first crush happened in a chat window. Type. Delete. Type. Delete. Send.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "Dan's first crush happened in a chat window. Type delete type delete send",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "Maya's feed has a lesson too. Men are a risk. Here are forty red flags.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 0.933,
+        "heard": "Maya's feed has a lesson too. Men are a risk. Here are 40 red flags.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "text": "And when two people do get close, there's a word for what happens. Situationship.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "And when two people do get close, there's a word for what happens.  Situationship.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "But the independent surveys point the same way. The wanting never dropped.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "But the independent surveys point the same way.  The wanting never dropped.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "Exhibit two. Strangers talked for a few minutes, then secretly rated each other.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 0.923,
+        "heard": "Exhibit 2. Strangers talked for a few minutes, then secretly rated each other.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "h13",
+    "text": "And the date itself? A walk costs nothing. Nobody ever fell in love with a bill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "And the date itself, a walk costs nothing.  Nobody ever fell in love with a bill.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "k7",
+    "text": "Hi. Sorry. Is that book as good as everyone says?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Hi, sorry, is that book as good as everyone says?",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "k15",
+    "text": "The way back was never going to be an app.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "The way back was never going to be an app.",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]
