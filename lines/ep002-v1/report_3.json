@@ -1,0 +1,305 @@
+[
+  {
+    "id": "a4",
+    "text": "You've seen the headlines. Gen Zee stopped dating. Gen Zee gave up on love.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.857,
+        "heard": "You've seen the headlines. Gen Z stopped dating. Gen Z gave up on love.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "He swipes right on almost everyone. Most men do. It's a numbers game.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "He swipes right on almost everyone, most men do, it's a numbers game.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "Forty of them just say hey. Six are things nobody asked to see.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.923,
+        "heard": "40 of them just say hey  Six are things nobody asked to see",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "text": "Dutch psychologists measured it. From the first profile to the last, acceptance fell twenty-seven percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.812,
+        "heard": "Dutch psychologists measured it. From the first profile to the last, acceptance fell 27%.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.812,
+        "heard": "Dutch psychologists measured it. From the first profile to the last, acceptance fell 27%.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.33,
+        "words_heard": 0.812,
+        "heard": "Dutch psychologists measured it. From the first profile to the last, acceptance fell 27%.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Half of Gen Zee say dating now gets in the way of their financial goals.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.933,
+        "heard": "Half of Gen Z's say dating now gets in the way of their financial goals.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "She's by the window, reading a book he loves. It's Maya. He doesn't know that yet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "She's by the window, reading a book he loves.  It's Maya, he doesn't know that yet.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "And here is what Dan can't see. Maya noticed him too.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "And here is what Dan can't see. Maya noticed him too.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "text": "And this generation got something no generation had before. An audience.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "And this generation got something no generation had before, an audience.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "In the nineteen eighties, about eighty-five percent of high school seniors went on dates.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.667,
+        "heard": "In the 1980s, about 85% of high school seniors went on dates.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.667,
+        "heard": "In the 1980s about 85% of high school seniors went on dates.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.667,
+        "heard": "In the 1980s, about 85% of high school seniors went on dates.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "e11",
+    "text": "Today, only about a third of young adults trust themselves to read the signals on a date.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "Today, only about a third of young adults trust themselves to read the signals on a date.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "Neither feed is trying to help. Each one is trying to keep them watching.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Neither feed is trying to help each one is trying to keep them watching",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "text": "All the risk of caring. None of the safety of being chosen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "All the risk of caring. None of the safety of being chosen.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "Ready. As if love were an exam you could fail in public.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "Ready? As if love were an exam you could fail in public.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "That one is called the liking gap. It showed up in study after study.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "That one is called the liking gap. It showed up in study after study.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "k1",
+    "text": "Friday again. Same coffee shop. Same window. Same book, nearly finished now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.67,
+        "words_heard": 1.0,
+        "heard": "Friday again, same coffee shop, same window, same book, nearly finished now.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "k9",
+    "text": "I'm not going to tell you what she said.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "I'm not going to tell you what she said.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "k17",
+    "text": "Friday night. Nine forty-seven. Two streets away, one window is dark.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.75,
+        "heard": "Friday night 9 47 two streets away one window is dark",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.75,
+        "heard": "Friday night 947 two streets away one window is dark",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.75,
+        "heard": "Friday night 947 two streets away one window is dark",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
