@@ -1,0 +1,107 @@
+[
+ {
+  "id": "b5",
+  "text": "The fake men matched with zero point six percent of the people they liked.",
+  "dur": 4.0,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.5,
+  "heard": {
+   "large-v3": "the fake men matched with zero six percent of the people they liked",
+   "medium.en": "the fake men matched with zero six percent of the people they liked"
+  },
+  "ok": false
+ },
+ {
+  "id": "c2",
+  "text": "A bank asked Gen Zee what one date costs them now. Two hundred and five dollars.",
+  "dur": 4.93,
+  "both_missed": [
+   "zee",
+   "dollars"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": false,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "a bank asked gen z what onedate costs them now two hundred and five",
+   "medium.en": "a bank asked gen z what one date costs them now two hundred and five"
+  },
+  "ok": false
+ },
+ {
+  "id": "c8",
+  "text": "But here's the strange part. A walk is free. A coffee is four dollars.",
+  "dur": 4.6,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "but here's the strange part a walk is free a coffee is four",
+   "medium.en": "but here's the strange part a walk is free a coffee is four"
+  },
+  "ok": false
+ },
+ {
+  "id": "f3",
+  "text": "You're too short. You're too broke. You're a wallet with legs. Give up.",
+  "dur": 3.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "you're too short you're too broke you're a wallet with legs give up",
+   "medium.en": "you're too short you're too broke you're a wallet with legs give up"
+  },
+  "ok": true
+ },
+ {
+  "id": "k18",
+  "text": "Dan isn't home.",
+  "dur": 1.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "dan isn't home",
+   "medium.en": "dan isn't home"
+  },
+  "ok": true
+ },
+ {
+  "id": "k3",
+  "text": "Exhibit A. Headphones. Exhibit B. What if she says no?",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.12,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "exhibit a headphones exhibit b what if she says no",
+   "medium.en": "exhibit a headphones exhibit b what if she says no"
+  },
+  "ok": false
+ }
+]
