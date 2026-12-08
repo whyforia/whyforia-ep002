@@ -1,0 +1,273 @@
+[
+  {
+    "id": "a5",
+    "text": "The first part is true. Only one young adult in three is actively dating.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "The first part is true, only one young adult in three is actively dating.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "So here are the numbers. Researchers built fake profiles, and liked everyone nearby.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "So here are the numbers.  Researchers built fake profiles and liked everyone nearby.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "text": "That isn't a joke. Pew asked young women on dating apps about explicit messages.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "That isn't a joke. PEW asked young women on dating apps about explicit messages.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "text": "They called it the rejection mind-set. Endless choice doesn't open you up. It closes you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 0.875,
+        "heard": "They called it the Rejection Mindset.  Endless Choice doesn't open you up.  It closes you.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "In a national survey of young singles, money was the number one barrier.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "In a national survey of young singles, money was the number one barrier.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "And inside Dan's head, a courtroom opens.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "And inside Dan's head, a courtroom opens.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "text": "She saw the sticker on his laptop. It's her favourite band.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 0.909,
+        "heard": "She saw the sticker on his laptop. It's her favorite band.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "d19",
+    "text": "A clumsy hello used to vanish. Now it can be a screenshot in a group chat.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "A clumsy hello used to vanish.  Now it can be a screenshot in a group chat.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "By twenty twenty-four, it was forty-six. Nearly cut in half.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.583,
+        "heard": "By 2024, it was 46 nearly cut in half",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.27,
+        "words_heard": 0.583,
+        "heard": "By 2024, it was 46, nearly cut in half.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.33,
+        "words_heard": 0.583,
+        "heard": "By 2024 it was 46, nearly cut in half.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "e12",
+    "text": "They aren't broken. They're beginners, being graded like experts.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "They aren't broken. They're beginners, being graded like experts.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "And fear is very, very watchable.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "And fear is very, very watchable.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Number six is the headline itself. Gen Zee doesn't want love. That one is simply false.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 0.875,
+        "heard": "Number 6 is the headline itself. Gen Z doesn't want love. That one is simply false.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "So what would get Dan across that room? Not confidence. Evidence.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.909,
+        "heard": "So what would get down across that room? Not confidence, evidence.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "Exhibit three, and the best one. Students were sent to talk to strangers, every day, for a week.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 0.944,
+        "heard": "Exhibit 3 and the best one. Students were sent to talk to strangers every day for a week.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "k2",
+    "text": "Dan sees her. And right on time, the courtroom opens.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Dan sees her and right on time the courtroom opens",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "k10",
+    "text": "Because under a video about all of this, one comment had two thousand likes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 0.857,
+        "heard": "Because under a video about all of this, one comment had 2000 likes.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "k18",
+    "text": "Dan isn't home.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.13,
+        "words_heard": 1.0,
+        "heard": "Dan isn't home.",
+        "gen_s": 1.9
+      }
+    ]
+  }
+]
