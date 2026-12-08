@@ -849,6 +849,8 @@ def face_icon(ctx, x, y, r, skin, hair, mouth=1, seed=0, a=1.0, long_hair=False)
 
 
 def heart(ctx, x, y, s=1.0, col=CORAL, a=1.0, lw=6, broken=False):
+    if s < 0.02:
+        return
     ctx.save()
     ctx.translate(x, y)
     ctx.scale(s, s)

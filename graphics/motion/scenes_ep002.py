@@ -1179,7 +1179,8 @@ def c6(ctx, t, d):
     fillstroke(ctx, WOOD2, 10)
     ctx.save()
     ctx.translate(420, 520)
-    ctx.scale(1, 1 - 1.7 * op)
+    v_ = 1 - 1.7 * op
+    ctx.scale(1, v_ if abs(v_) > 0.03 else 0.03)
     rrect(ctx, 0, 0, 620, 340, 30)
     fillstroke(ctx, WOOD, 10)
     ctx.restore()
