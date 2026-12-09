@@ -56,18 +56,33 @@ for k, col in enumerate((CORAL, GOLD, ROSE)):
     line(c, [(950, 780), (fx, fy)], 10, hexc("5FA777"))
     circle(c, fx, fy, 46); fillstroke(c, col, 7)
     circle(c, fx, fy, 15); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
-# top left, small: only the judge's head shows above the bench; the gavel hits the bench top
-big_char(c, S.JUDGE, 170, 780, 0.75, facing=1, action="idle", look=(1, 0.3), mouth="open", brow="down")
-rrect(c, 20, 425, 380, 420, 10); fillstroke(c, hexc("6B4423"), 7)
-rrect(c, 0, 400, 420, 38, 8); fillstroke(c, hexc("8A5632"), 7)
-gx, gy = 360, 400                                   # where the gavel lands
-line(c, [(215, 404), (345, 300)], 26, INK)          # sleeve over the bench edge
-line(c, [(215, 404), (345, 300)], 16, hexc("1E1B2E"))
-line(c, [(gx, gy - 40), (352, 300)], 11, hexc("8A5632"))   # handle
-circle(c, 349, 300, 16); fillstroke(c, S.JUDGE.skin, 6)    # hand
-rrect(c, gx - 48, gy - 48, 96, 46, 9); fillstroke(c, hexc("B77B4B"), 6)  # head, flat on the bench
-for an in (math.pi * 0.98, math.pi * 1.22, math.pi * 1.78, math.pi * 0.02):
-    line(c, [(gx + 70 * math.cos(an), gy - 22 + 55 * math.sin(an)), (gx + 105 * math.cos(an), gy - 22 + 85 * math.sin(an))], 7, AMBER)
+# top left: the judge behind his bench (chest up), mid-strike: gavel head on the sound block
+c.save(); c.translate(0, -160)          # the whole judge group sits high, in the top-left corner
+glowc(c, 200, 320, 300, AMBER, 0.25)
+big_char(c, S.JUDGE, 190, 825, 0.85, facing=1, action="idle", look=(1, 0.4), mouth="open", brow="down")
+ROBE = S.JUDGE.L["body"]
+sh, el, hd = (205, 412), (285, 445), (345, 392)          # shoulder, elbow, hand
+line(c, [sh, el, hd], 30, INK); line(c, [sh, el, hd], 20, ROBE)
+rrect(c, 0, 470, 450, 420, 10); fillstroke(c, hexc("6B4423"), 7)          # bench front
+rrect(c, -20, 452, 490, 36, 8); fillstroke(c, hexc("8A5632"), 7)          # bench top
+# the swing: two faint arcs showing where the gavel came from
+for r_, a_ in ((95, 0.45), (120, 0.3)):
+    c.new_path(); c.arc(345, 392, r_, -1.9, -0.15); c.set_line_width(6); rgba(c, WHITE, a_); c.stroke()
+# sound block on the bench
+c.new_path(); c.save(); c.translate(418, 452); c.scale(1, 0.32); c.arc(0, 0, 52, 0, 2 * math.pi); c.restore()
+fillstroke(c, hexc("B77B4B"), 6)
+rrect(c, 366, 430, 104, 22, 4); fillstroke(c, hexc("A06A3F"), 6)
+# gavel: handle from the hand down to the head, head square on the block
+ang = math.atan2(425 - 392, 418 - 345)
+line(c, [hd, (418 - 8, 418)], 12, INK); line(c, [hd, (418 - 8, 418)], 6, hexc("8A5632"))
+c.save(); c.translate(418, 410); c.rotate(ang)
+rrect(c, -22, -48, 44, 96, 9); fillstroke(c, hexc("B77B4B"), 6)
+c.restore()
+circle(c, hd[0], hd[1], 17); fillstroke(c, S.JUDGE.skin, 6)
+# impact: a burst where wood meets wood
+for an in (-0.75, -1.25, -1.9, -2.45, -2.95):
+    line(c, [(418 + 66 * math.cos(an), 432 + 50 * math.sin(an)), (418 + 92 * math.cos(an), 432 + 78 * math.sin(an))], 8, AMBER)
+c.restore()
 # a woman to his right, looking him up and down like he's embarrassing himself
 W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("A0522D"), hair_style="pony")
 big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="idle", look=(1, 0.35), mouth="smirk", blush=0.6)
