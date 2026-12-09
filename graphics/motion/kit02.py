@@ -564,12 +564,17 @@ def count(t, at, dur, v0, v1):
     return v0 + (v1 - v0) * ease_out(clamp((t - at) / dur))
 
 
+SCREEN_SCALE = [1.0]   # set by the montage to engine.SCALE (2.0 at 4K)
+
+
 def chapter(ctx, t, d, n, title, col=CORAL):
     """Chapter stamp in the corner, drawn in screen space over a shot."""
     k = ease_out(clamp(t / 0.5))
     out = 1 - ease_in_out(clamp((t - (d - 0.5)) / 0.5)) if d > 1.5 else 1
     a = k * out
     ctx.save()
+    ctx.identity_matrix()                      # screen space: a reframe cut-in never crops the stamp
+    ctx.scale(SCREEN_SCALE[0], SCREEN_SCALE[0])
     ctx.translate(90 - 300 * (1 - k), 90)
     rrect(ctx, 0, 0, 110, 110, 24)
     fillstroke(ctx, col, 7, a)

@@ -111,6 +111,8 @@ def wrap(fn, reframe, t_off=0.0, d_all=None):
     z0 = 1.0 if reframe == 0 else 1.07
 
     def shot_fn(ctx, t, d):
+        import kit02
+        kit02.SCREEN_SCALE[0] = engine.SCALE
         ctx.save()
         if reframe:
             ctx.translate(engine.W / 2, engine.H / 2)
