@@ -1,13 +1,10 @@
-# Ep. 002 — YouTube package (draft, 9 Dec 2026)
+# Ep. 002 — YouTube package (9 Dec 2026)
 
-## Title (owner decides) — built on the searched phrase "why gen z stopped dating"
-1. **Why Gen Z Stopped Dating (It's Not What You Think)**  ← recommended
-2. Why Gen Z Stopped Dating: The 5 Seconds Nobody Dares
-3. Gen Z Didn't Give Up on Love. Dating Got Too Expensive.
-4. Why Nobody Asks Anyone Out Anymore
+## Title (chosen by the owner, 9 Dec 2026)
+**Why Gen Z Stopped Dating (It's Not What You Think)**
 
-Thumbnail ideas (drawn in code, after the owner sees the video): the two tables and the "3 m" line;
-Dan in the dock with "GUILTY?"; the desert and the swamp with one glass of water.
+Thumbnails (drawn in code): `thumbnails/ep002/ep002_thumb_A.png` "BOTH TOO SCARED", `_B` "86% STILL WANT IT",
+`_C` "HE NEVER ASKED". The owner picks one.
 
 ## Description
 Only one young adult in three is actively dating. But 86% still expect to marry, and 80% of Gen Z believe they will find true love. So nobody gave up on love. Something broke between wanting it and doing it.
