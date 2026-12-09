@@ -239,6 +239,7 @@ def a9(ctx, t, d):
     grad(ctx, hexc("14122A"), hexc("2E2A5C"))
     spotlight(ctx, 960, 900, 330, (960, -80), CREAM, 0.2 + 0.05 * math.sin(t * 7))
     up = ease_in_out(clamp((t - 0.6) / 1.0))
+    chair(ctx, 930, 900, 1)
     DAN.draw(ctx, t, 960, 900, 1, "sit" if up < 0.5 else "idle", look=(1, 0), mouth="oh", fear=0.8, blush=0.6, brow="up")
     beat = abs(math.sin(t * 7))
     heart(ctx, 960 + 16, 560 + 60 * (1 - up), 0.5 + 0.25 * beat, CORAL)

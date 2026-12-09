@@ -18,3 +18,6 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Data | Ce |
 |---|---|
 | 2026-12-09 | Repo pornit din uneltele ep. 001; fișa de fapte (22 de surse citite direct); script v3 (133 de replici, ~1.670 de cuvinte, ~11 min) |
+| 2026-12-09 | Vocea: 133 de replici (Whyforia Narrator v1), verificate pe două modele ASR; 6 refăcute. Mix 10:05 la -14 LUFS: muzică doar în 5 momente scurte (deschidere, tribunalul, „trei metri”, finalul, ieșirea), 2 lovituri de bas, un „whoosh” discret la fiecare capitol |
+| 2026-12-09 | Grafică: kit nou `kit02` (personaje cu gură: zâmbet, încruntare, vorbit, uimire), 161 de desene unice → 181 de cadre, toate ≤ 5 s; replicile lungi cu un singur desen au tăietură de cadru în aceeași acțiune. Verificat pe foi de contact (început și sfârșit de cadru) + test pe fiecare al doilea cadru |
+| 2026-12-09 | Schița vizuală `plans/ep002-visual.md`; pachetul YouTube (titluri propuse, descriere, capitole, surse) în `episodes/publish/002-youtube.md`. LanguageTool: nicio greșeală reală |
