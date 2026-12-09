@@ -57,8 +57,8 @@ for k, col in enumerate((CORAL, GOLD, ROSE)):
     circle(c, fx, fy, 46); fillstroke(c, col, 7)
     circle(c, fx, fy, 15); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
 # a woman to his right, looking him up and down like he's embarrassing himself
-W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("2B1D2E"), hair_style="long")
-big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="point", look=(1, 0.35), mouth="smirk", brow="down")
+W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("A0522D"), hair_style="pony")
+big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="idle", look=(1, 0.35), mouth="smirk", blush=0.6)
 # her face: heavy-lidded, one eyebrow up, a one-sided smirk (the "really?" look)
 SK = hexc("C68B5E")
 for ex, ey in ((1443, 451), (1508, 451)):
