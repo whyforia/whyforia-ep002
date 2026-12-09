@@ -64,7 +64,8 @@ class Char:
         self.hand = (0, 0)
 
     def draw(self, ctx, t, x, y, facing=1, action="idle", look=None, alpha=1.0, phase=0.0, fear=0.0,
-             mouth="smile", brow=None, prop=None, hp=None, blush=0.0, glow=None, lean=0.0, talk=0.0, seat=False):
+             mouth="smile", brow=None, prop=None, hp=None, blush=0.0, glow=None, lean=0.0, talk=0.0, seat=False,
+             stride=None, cycle=None, lift=0.0):
         """x, y = feet position (or the floor under a seated figure). facing +1 right / -1 left.
         action: idle, walk, run, sit, type, point, arms_up, cheer, head_hands, shrug, talk, hold, think,
                 cower, phone, read, wave, reach, slump, chin
@@ -82,16 +83,55 @@ class Char:
         bob = 0
         legA = legB = 0.0
         seated = seat or action == "sit"
-        if action in ("walk", "run"):
-            f = 2.0 if action == "walk" else 3.4
-            ph = t * f * TAU + phase
-            amp = 0.42 if action == "walk" else 0.75
-            legA, legB = amp * math.sin(ph), -amp * math.sin(ph)
-            bob = -abs(math.sin(ph)) * (7 if action == "walk" else 15)
+        feet = None
+        gait = "run" if action == "run" else ("walk" if action in ("walk", "balance") else None)
+        if gait:
+            # Ground-locked gait: the planted foot does not slide. The leg cycle is driven by the
+            # distance actually travelled over the ground (stride, in screen px), never by the clock.
+            # A walk/run with no stride given is a bug (feet would skate): treat it as standing still.
+            run = gait == "run"
+            if stride is None:
+                raise ValueError("walk/run without stride: feet would skate. Use walk() or pass stride=")
+            C = (cycle if cycle else (300.0 if run else 190.0) * s) / s   # one full cycle, local units
+            dist = (stride or 0.0) / s
+            p0 = dist / C + phase / TAU
+            stance = 0.4 if run else 0.5
+            reach = C / 2 * stance * 2 / 2            # stance foot travels C*stance; centred on the hip
+            reach = C * stance / 2
+            feet = []
+            hips = []
+            for q in (p0 % 1.0, (p0 + 0.5) % 1.0):
+                if q < stance:                                   # planted: moves back linearly
+                    fx, up = reach - 2 * reach * (q / stance), 0.0
+                    hips.append(fx)
+                else:                                            # swing: forward, lifted
+                    u = (q - stance) / (1 - stance)
+                    fx = -reach + 2 * reach * ease_in_out(u)
+                    up = (34 if run else 20) * math.sin(math.pi * u) * min(1.0, C / 160)
+                feet.append((fx, up))
+            hx_ = hips[0] if hips else 0.0
+            if hips:
+                bob = (150 - math.sqrt(max(1.0, 148.5 ** 2 - hx_ ** 2)))
+            else:                                                # run flight phase
+                bob = -8
+            if run:
+                bob -= 6 * math.sin(2 * TAU * p0)
+            legA, legB = (feet[0][0] / 75.0, feet[1][0] / 75.0)
         aF, aB = 0.12 * math.sin(t * 2.4 + sd), -0.1 * math.sin(t * 2.4 + sd)
         elbowF = elbowB = 0.15
         if action in ("walk", "run"):
-            aF, aB = -legA * 0.9, -legB * 0.9
+            aF, aB = -legA * (0.9 if action == "walk" else 1.2), -legB * (0.9 if action == "walk" else 1.2)
+            if action == "run":
+                elbowF = elbowB = 1.3
+        elif action == "balance":
+            # tightrope: arms straight out to the sides, wobbling
+            w = 0.18 * math.sin(t * 3.1 + sd)
+            aF, aB, elbowF, elbowB = 1.55 + w, -1.55 + w, -0.1, 0.1
+        elif action == "press":
+            # front raise: from the waist to shoulder height, always in front of the chest, never over the face
+            k2 = clamp(lift)
+            aF = aB = 0.35 + 1.25 * k2
+            elbowF = elbowB = 0.25 - 0.2 * k2
         elif action == "type":
             aF, aB, elbowF, elbowB = 1.0 + 0.06 * math.sin(t * 18), 0.9 + 0.06 * math.sin(t * 17 + 1), 0.8, 0.8
         elif action == "point":
@@ -132,9 +172,20 @@ class Char:
         cower = 1 - 0.12 * fear - (0.06 if action == "slump" else 0)
         body_h = 210 * breathe * cower
         pants = L.get("pants", mix(L["body"], INK, 0.45))
-        for leg, shade in ((legB, 0.75), (legA, 1.0)):
+        for i_, (leg, shade) in enumerate(((legB, 0.75), (legA, 1.0))):
             hip = ((-11 if shade < 1 else 11) if not seated else (-4 if shade < 1 else 4), -150)
-            if seated:
+            if feet is not None and not seated:
+                fx, up = feet[1 - i_]
+                foot = (hip[0] + fx, -bob - up)
+                dx, dy = foot[0] - hip[0], foot[1] - hip[1]
+                D = min(149.5, math.hypot(dx, dy))
+                ang = math.acos(D / 150.0)
+                ux, uy = dx / max(D, 1e-6), dy / max(D, 1e-6)
+                kx = ux * math.cos(-ang) - uy * math.sin(-ang)
+                ky = ux * math.sin(-ang) + uy * math.cos(-ang)
+                knee = (hip[0] + kx * 75, hip[1] + ky * 75)
+                foot = (hip[0] + ux * D, hip[1] + uy * D)
+            elif seated:
                 knee = (hip[0] + 72, hip[1] + 6)
                 foot = (knee[0] + 4 + (6 if shade < 1 else 0), knee[1] + 76)
             else:
@@ -146,7 +197,10 @@ class Char:
             rgba(ctx, INK, alpha)
             ctx.fill()
         top = -150 - body_h
-        self._arm(ctx, (-4, top + 30), aB, elbowB, mix(L["body"], INK, 0.25), alpha, None, t)
+        bar = prop if isinstance(prop, tuple) and prop and prop[0] == "dumbbell" else None
+        if bar:
+            prop = None
+        hB = self._arm(ctx, (-4, top + 30), aB, elbowB, mix(L["body"], INK, 0.25), alpha, None, t)
         ctx.new_path()
         ctx.move_to(-34, top + 18)
         ctx.curve_to(-38, top, 38, top, 34, top + 18)
@@ -248,7 +302,27 @@ class Char:
             for ex in (-48, 48):
                 rrect(ctx, hx + ex - 11, hy - 16, 22, 36, 9)
                 fillstroke(ctx, CORAL, 5, alpha)
-        self._arm(ctx, (8, top + 30), aF, elbowF, L["body"], alpha, prop, t)
+        hF = self._arm(ctx, (8, top + 30), aF, elbowF, L["body"], alpha, prop, t)
+        if bar:
+            # one dumbbell held in both fists, drawn on top of the hands so it is clearly gripped
+            mx_, my_ = (hB[0] + hF[0]) / 2 + 6, (hB[1] + hF[1]) / 2
+            col_ = bar[1] if len(bar) > 1 else GREY
+            word_ = bar[2] if len(bar) > 2 else None
+            ctx.save()
+            ctx.translate(mx_, my_)
+            ctx.scale(facing, 1)
+            ctx.scale(0.42, 0.42)
+            rrect(ctx, -110, -12, 220, 24, 8)
+            fillstroke(ctx, mix(GREY, WHITE, 0.3), 6, alpha)
+            for sx in (-1, 1):
+                rrect(ctx, sx * 110 - 26, -60, 52, 120, 12)
+                fillstroke(ctx, col_, 7, alpha)
+            if word_:
+                text(ctx, word_, 0, -30, WHITE, align="center", face="Bebas Neue", size=50, bold=False)
+            ctx.restore()
+            for hh in (hB, hF):
+                circle(ctx, hh[0], hh[1], 11)
+                fillstroke(ctx, self.skin, 4, alpha)
         ctx.restore()
 
     def _mouth(self, ctx, mx, my, mouth, t, alpha, talk, fear):
@@ -351,6 +425,7 @@ class Char:
             ctx.restore()
         circle(ctx, h[0], h[1], 11)
         fillstroke(ctx, self.skin, 4, alpha)
+        return h
 
     def _hair_back(self, ctx, hx, hy, L, alpha, t):
         st, col = L["hair_style"], L["hair"]
@@ -422,8 +497,23 @@ def walk(person, ctx, t, d, x0, x1, y, action="walk", ease=False, **kw):
         k = ease_in_out(k)
     x = x0 + (x1 - x0) * k
     facing = 1 if x1 >= x0 else -1
+    kw.setdefault("stride", abs(x - x0))
+    kw.setdefault("cycle", gait_cycle(person, abs(x1 - x0), d, action))
     person.draw(ctx, t, x, y, facing=facing, action=action, **kw)
     return x
+
+
+def gait_cycle(person, dist, dur, action="walk"):
+    """Screen length of one full gait cycle so the legs step at a natural cadence for the speed.
+    Slow movers take short steps (never fast tiny shuffles, never slow giant ones)."""
+    s = person.scale * person.L["h"] * 1.45
+    full = (300.0 if action == "run" else 190.0) * s
+    if action == "balance":
+        full *= 0.6                                    # small careful steps
+    speed = dist / max(dur, 0.01)
+    lo, hi = (1.2, 1.9) if action == "walk" else (2.0, 2.8)   # cadence range, cycles per second
+    f = max(lo, min(hi, speed / (0.7 * full)))
+    return max(0.45 * full, min(full, speed / f))
 
 
 def mini(ctx, x, y, s=1.0, col=GREY, on=True, mouth=1, a=1.0, t=0.0, seed=0):

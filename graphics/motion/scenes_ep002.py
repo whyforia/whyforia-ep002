@@ -546,15 +546,16 @@ def b10(ctx, t, d):
                   brow="up" if t > 1.2 else None)
         # the phone buzzes, the badge pops
         if t > 0.8:
-            bx, by = 940 + 6 * math.sin(t * 60), 520
+            bx, by = 800 + 6 * math.sin(t * 60), 380
             circle(ctx, bx, by, 86 * pop(t, 0.8))
             fillstroke(ctx, CORAL, 8)
             text(ctx, "53", bx, by + 34, WHITE, align="center", face="Bebas Neue", size=110, bold=False)
         for k in range(14):
             ph = ((t * 0.8 + k / 14) % 1)
             an = k * TAU / 14
-            if t > 1.0:
-                bubble(ctx, 940 + math.cos(an) * (120 + ph * 520), 520 + math.sin(an) * (100 + ph * 360), 90, 50,
+            bxx, byy = 800 + math.cos(an) * (120 + ph * 520), 380 + math.sin(an) * (100 + ph * 300)
+            if t > 1.0 and math.hypot(bxx - 1100, byy - 470) > 170:   # never across her face
+                bubble(ctx, bxx, byy, 90, 50,
                        WHITE, -1 if k % 2 else 1, 1 - ph, 4)
 
 
@@ -1032,8 +1033,9 @@ def c1(ctx, t, d):
         chair(ctx, 560, 900, 1)
         chair(ctx, 1360, 900, -1)
         dinner_table(ctx, t, 960, 720)
-        g = k_(t, d * 0.45, 0.7)
-        DAN.draw(ctx, t, 600 - 500 * (1 - g), 900, 1, "sit" if g > 0.95 else "walk", look=(1, 0), mouth="smile", seat=g > 0.95)
+        g = ease_in_out(clamp(t / (d * 0.5)))
+        DAN.draw(ctx, t, 600 - 700 * (1 - g), 900, 1, "sit" if g >= 1 else "walk", look=(1, 0), mouth="smile", seat=g >= 1,
+                 stride=700 * g, cycle=gait_cycle(DAN, 700, d * 0.5))
     chapter(ctx, t, d, 2, "THE PRICE", AMBER)
 
 
@@ -1056,8 +1058,8 @@ def c2(ctx, t, d):
         c = Char(["man", "woman", "man"][k], seed=40 + k, skin=SKINS[(k + 2) % 5], scale=0.8,
                  body=[MINT, ROSE, SKYB][k])
         c.draw(ctx, t + k, 480 - k * 170, 900, 1, "think" if k == 0 else "idle", look=(1, 0), mouth="flat")
-    bubble(ctx, 900, 250, 420, 130, WHITE, -1)
-    label(ctx, "One date costs...?", 900, 268, 46, INK, shadow=False)
+    bubble(ctx, 1080, 400, 420, 130, WHITE, -1)
+    label(ctx, "One date costs...?", 1080, 418, 46, INK, shadow=False)
 
 
 @shot("c2", 1)
@@ -1092,8 +1094,8 @@ def c3(ctx, t, d):
         # the stranger: a silhouette with a question mark for a face, already fading
         a = 1 - 0.75 * ease_in_out(clamp((t - d * 0.5) / (d * 0.45)))
         st = Char("woman", seed=9, skin=mix(DUSK, NIGHT, 0.4), body=mix(DUSK, NIGHT, 0.2), hair=NIGHT, pants=NIGHT)
-        st.draw(ctx, t, 1330, 900, -1, "sit", look=(1, 0), mouth="none", alpha=a, seat=True)
-        text(ctx, "?", 1318, 500, AMBER, a=a, align="center", face="Bebas Neue", size=90, bold=False)
+        st.draw(ctx, t, 1330, 900, -1, "sit", look=(1, 0), mouth="flat", alpha=a, seat=True)
+        text(ctx, "?", 1335, 300 + 8 * math.sin(t * 3), AMBER, a=a, align="center", face="Bebas Neue", size=110, bold=False)
 
 
 def piggy(ctx, t, x, y, s=1.0, crack=0.0):
@@ -1204,7 +1206,7 @@ def c7(ctx, t, d):
     k = int(t * 1.4) % 3
     w = Char("man", seed=14, skin=SKINS[2], body=[hexc("E76F51"), hexc("2A9D8F"), hexc("8E8AA3")][k],
              apron=[None, hexc("264653"), None][k], scale=0.9)
-    w.draw(ctx, t, 430, 1020, 1, ["hold", "type", "walk"][k], look=(1, 0), mouth="sad", brow="sad", prop=[None, None, "cup"][k])
+    w.draw(ctx, t, 430, 1020, 1, ["hold", "type", "hold"][k], look=(1, 0), mouth="sad", brow="sad", prop=[None, None, "cup"][k])
     for j, nm in enumerate(("6 AM", "2 PM", "10 PM")):
         card(ctx, 250 + j * 180, 160, 150, 80, AMBER if j == k else mix(NIGHT, WHITE, 0.2), 16)
         label(ctx, nm, 250 + j * 180, 182, 48, INK if j == k else WHITE, face="Bebas Neue", bold=False, shadow=False)
@@ -1254,7 +1256,7 @@ def c9(ctx, t, d):
         rrect(ctx, x, base - h, 460, h + 200, 10)
         fillstroke(ctx, [CORAL, DUSK, DUSK, DUSK][k] if k == 0 else mix(DUSK, WHITE, 0.08 * k), 9)
     label(ctx, "ASK", 530, 720, 240, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.5))
-    DAN_S.draw(ctx, t, 150 + 20 * math.sin(t), 960, 1, "think", look=(1, -1), mouth="oh", fear=0.6, brow="up")
+    DAN_S.draw(ctx, t, 150, 960, 1, "think", look=(1, -1), mouth="oh", fear=0.6, brow="up")
     card(ctx, 1700, 610 + 8 * math.sin(t * 2), 150, 190, WHITE, 10, 1, 6, 0.1)
     label(ctx, "$", 1700, 640, 110, INK, face="Bebas Neue", bold=False, shadow=False)
     label(ctx, "the bill", 1700, 480, 44, AMBER)
@@ -1335,11 +1337,11 @@ def d2b(ctx, t, d):
     with cam(ctx, t, d, 1.08, 1.0, (1000, 540), (960, 540)):
         cafe_two(ctx, t, dan_kw=dict(action="chin", look=(1, -0.2), mouth="oh", blush=0.5))
     if t > 0.5:
-        card(ctx, 1560, 240, 330 * pop(t, 0.5), 110, INK, 24)
-        label(ctx, "MAYA", 1560, 276, 100, AMBER, face="Bebas Neue", bold=False, shadow=False)
+        card(ctx, 1560, 110, 330 * pop(t, 0.5), 110, INK, 24)
+        label(ctx, "MAYA", 1560, 146, 100, AMBER, face="Bebas Neue", bold=False, shadow=False)
     if t > 1.1:
-        card(ctx, 1560, 338, 520, 64, INK, 20)
-        label(ctx, "(he doesn't know that yet)", 1560, 350, 38, WHITE, shadow=False)
+        card(ctx, 1560, 208, 520, 64, INK, 20)
+        label(ctx, "(he doesn't know that yet)", 1560, 220, 38, WHITE, shadow=False)
     heart(ctx, 760, 270 + 8 * math.sin(t * 5), 0.5 * k_(t, 0.3), CORAL, k_(t, 0.3))
 
 
@@ -1414,7 +1416,8 @@ def d3(ctx, t, d):
         JUDGE.draw(ctx, t, 960, 840, 1, "hold", look=(0, 1), mouth="flat", brow="down", prop="gavel", alpha=a)
         ctx.restore()
         spotlight(ctx, 960, 880, 420, (960, -60), CREAM, 0.15 * a)
-        label(ctx, "THE COURT OF DAN'S HEAD", 960, 1010, 84, WHITE, face="Bebas Neue", bold=False, a=a)
+        card(ctx, 960, 985, 900, 110, INK, 24, a)
+        label(ctx, "THE COURT OF DAN'S HEAD", 960, 1015, 84, WHITE, face="Bebas Neue", bold=False, a=a, shadow=False)
 
 
 def easel(ctx, t, x, y, title, draw_icon, at=0.0):
@@ -1546,7 +1549,8 @@ def d7(ctx, t, d):
     big(ctx, t, "GUILTY", 960, 250, 260, CORAL, d * 0.62)
     n = max(0, 4 - int(t / 0.25)) if t < 1.0 else 0
     if n:
-        label(ctx, f"0:0{n}", 1520, 300, 120, AMBER, face="Bebas Neue", bold=False)
+        card(ctx, 1180, 330, 200, 120, INK, 20)
+        label(ctx, f"0:0{n}", 1180, 375, 110, AMBER, face="Bebas Neue", bold=False, shadow=False)
 
 
 @shot("d7", 1)
@@ -1605,7 +1609,7 @@ def d10(ctx, t, d):
 
 @shot("d11")
 def d11(ctx, t, d):
-    with cam(ctx, t, d, 2.4, 3.0, (850, 610), (840, 600)):
+    with cam(ctx, t, d, 2.4, 2.9, (860, 650), (850, 645)):
         cafe_two(ctx, t)
     # her view: the sticker glows
     glowc(ctx, 925, 440, 360, CORAL, 0.35 + 0.1 * math.sin(t * 4))
@@ -1921,6 +1925,8 @@ def d21(ctx, t, d):
     for k in range(9):
         ph = ((t * 0.7 + k / 9) % 1)
         x = 400 + (k * 197) % 1150
+        if abs(x - 960) < 220:
+            x = 960 + (260 if x >= 960 else -260)
         s_ = ["CRINGE", "SIMP", "ICK"][k % 3]
         ctx.save()
         ctx.translate(x, -80 + ph * 900)
@@ -2006,8 +2012,8 @@ def e2(ctx, t, d):
     line(ctx, [(-10, 900), (W + 10, 900)], 8, INK)
     a = Char("eighties_m", seed=61, skin=SKINS[0], scale=0.9)
     b = Char("eighties", seed=62, skin=SKINS[2], scale=0.9)
-    xa = walk(a, ctx, t, d, 300, 700, 900, mouth="grin", talk=0.4)
-    walk(b, ctx, t, d, 450, 850, 900, mouth="smile", phase=1.2)
+    xa = walk(a, ctx, t, d, 260, 660, 900, mouth="grin", talk=0.4)
+    walk(b, ctx, t, d, 440, 840, 900, mouth="smile", phase=1.2)
     heart(ctx, xa + 80, 330 + 10 * math.sin(t * 5), 0.5, CORAL)
     # tally marks: years of reps on the wall
     n = int(count(t, 0.2, d - 0.6, 0, 60))
@@ -2043,8 +2049,8 @@ def e3(ctx, t, d):
     for k in range(3):
         a = Char("eighties_m", seed=80 + k, skin=SKINS[(k + 1) % 5], scale=0.72, body=[hexc("F2C037"), hexc("E76F51"), MINT][k])
         b = Char("eighties", seed=90 + k, skin=SKINS[(k + 3) % 5], scale=0.7, body=[hexc("E94F8A"), SKYB, hexc("C9B6FF")][k])
-        x = walk(a, ctx, t + k, d, 100 + k * 520, 420 + k * 520, 900 + 30 * (k % 2), mouth="grin", phase=k)
-        walk(b, ctx, t + k, d, 190 + k * 520, 510 + k * 520, 900 + 30 * (k % 2), mouth="smile", phase=k + 1)
+        x = walk(a, ctx, t, d, 60 + k * 560, 330 + k * 560, 900 + 30 * (k % 2), mouth="grin", phase=k * 2.1)
+        walk(b, ctx, t, d, 200 + k * 560, 470 + k * 560, 900 + 30 * (k % 2), mouth="smile", phase=k * 2.1 + 2.6)
         heart(ctx, x + 50, 430 + 30 * (k % 2) + 8 * math.sin(t * 5 + k), 0.32, CORAL)
     card(ctx, 330, 120, 420, 130, INK, 26)
     label(ctx, "THE 1980s", 330, 152, 100, AMBER, face="Bebas Neue", bold=False, shadow=False)
@@ -2201,7 +2207,7 @@ def e10(ctx, t, d):
     g = pop(t, 0.5) if t > 0.5 else 0
     if g:
         ctx.save()
-        ctx.translate(1000, 260 + 10 * math.sin(t * 3))
+        ctx.translate(1180, 150 + 10 * math.sin(t * 3))
         ctx.scale(g, g)
         rrect(ctx, -230, -80, 460, 160, 26)
         fillstroke(ctx, WHITE, 10)
@@ -2223,14 +2229,15 @@ def e11(ctx, t, d):
     a.draw(ctx, t, 600, 900, 1, "sit", look=(1, 0), mouth="oh", fear=0.6, seat=True)
     b.draw(ctx, t, 1330, 900, -1, "sit", look=(1, 0), mouth=["smile", "flat", "smirk"][int(t * 1.5) % 3], seat=True)
     # the signals he cannot read: a traffic light going haywire over her head
-    rrect(ctx, 1260, 110, 130, 330, 30)
+    rrect(ctx, 1170, 150, 330, 120, 30)
     fillstroke(ctx, INK, 8)
+    line(ctx, [(1335, -10), (1335, 150)], 8, INK)
     on = int(t * 4) % 3
     for k, c in enumerate((CORAL, AMBER, MINT)):
-        circle(ctx, 1325, 170 + k * 100, 38)
+        circle(ctx, 1235 + k * 100, 210, 38)
         fillstroke(ctx, c if k == on else mix(c, INK, 0.75), 5)
     for k in range(3):
-        text(ctx, "?", 520 + k * 70, 300 - 30 * math.sin(t * 3 + k), WHITE, align="center", face="Bebas Neue", size=110, bold=False)
+        text(ctx, "?", 520 + k * 70, 250 - 30 * math.sin(t * 3 + k), WHITE, align="center", face="Bebas Neue", size=110, bold=False)
 
 
 @shot("e11", 1)
@@ -2351,7 +2358,7 @@ def f2(ctx, t, d):
 @shot("f3")
 def f3(ctx, t, d):
     bokeh(ctx, t, hexc("14183A"), hexc("1E2A50"), 36)
-    phone(ctx, 300, 560, 0.9, -0.08, INK, BLUE)
+    feed_phone(ctx, t, 300, 560, 0.9, ["TOO SHORT?|SWIPE LEFT", "NO MONEY|NO HONEY", "WHY EVEN|TRY"], BLUE)
     words = ["TOO SHORT", "TOO BROKE", "GIVE UP"]
     for k, s_ in enumerate(words):
         at = 0.2 + k * d * 0.22
@@ -2363,10 +2370,10 @@ def f3(ctx, t, d):
             label(ctx, s_, x, y + 34, 90, WHITE, face="Bebas Neue", bold=False, shadow=False)
     DAN.draw(ctx, t, 1620, 1060, -1, "cower", look=(1, 0), mouth="grit", fear=0.8)
     # a wallet with legs trots along the bottom, facing its direction of travel
-    wx = 300 + (t / max(d, 0.1)) * 900
-    ph = t * 12
+    wx = 640 + (t / max(d, 0.1)) * 640
+    ph = (wx - 640) / 22.0          # legs driven by distance travelled: no skating
     for k in (-1, 1):
-        line(ctx, [(wx + k * 30, 960), (wx + k * 30 + 22 * math.sin(ph + k), 1030)], 10, INK)
+        line(ctx, [(wx + k * 30, 960), (wx + k * 30 - 22 * math.sin(ph + (k + 1) * math.pi / 2), 1030)], 10, INK)
     rrect(ctx, wx - 80, 880, 160, 90, 14)
     fillstroke(ctx, WOOD, 7)
     circle(ctx, wx + 50, 912, 8)
@@ -2430,12 +2437,12 @@ def f6(ctx, t, d):
     rgba(ctx, INK)
     ctx.fill()
     v = int(count(t, 0, d, 4, 9)), int((t * 37) % 60)
-    card(ctx, cx, cy + 90, 380, 80, INK, 14)
-    label(ctx, f"WATCH TIME {v[0]}:{v[1]:02d}:00", cx, cy + 112, 46, MINT, face="Space Mono", shadow=False)
+    card(ctx, cx, cy + 90, 480, 80, INK, 14)
+    label(ctx, f"WATCH TIME {v[0]}:{v[1]:02d}:00", cx, cy + 104, 34, MINT, face="Space Mono", shadow=False)
     for sx, ch, tint in ((-1, DAN_S, BLUE), (1, MAYA_S, CORAL)):
         px = cx + sx * 560
         line(ctx, [(cx + sx * 200, cy + 150), (px, 520)], 6, WHITE, 0.7)
-        phone(ctx, px, 700, 0.42, 0, INK, tint)
+        feed_phone(ctx, t + sx, px, 700, 0.42, ["KEEP|WATCHING", "YOU WON'T|BELIEVE THIS", "NEXT|VIDEO"], tint)
         ch.draw(ctx, t, px + sx * 190, 1040, -sx, "phone", look=(1, 0), mouth="flat", glow=tint)
 
 
@@ -2620,18 +2627,22 @@ def f11b(ctx, t, d):
 def f12(ctx, t, d):
     grad(ctx, hexc("F6EFE3"), hexc("E8D8C0"))
     # a dictionary entry
-    card(ctx, 960, 520, 1400, 620, WHITE, 18)
+    card(ctx, 960, 380, 1400, 540, WHITE, 18)
     g = k_(t, d * 0.5, 0.4)
-    text(ctx, "situationship", 320, 400, INK, a=g, face="Fredoka", size=130)
-    text(ctx, "noun", 320, 470, GREY, a=g, face="Fredoka", size=44, bold=False)
-    text(ctx, "1. more than friends.", 320, 580, INK, a=k_(t, d * 0.6), face="Fredoka", size=60, bold=False)
-    text(ctx, "2. less than anything you can name.", 320, 670, INK, a=k_(t, d * 0.75), face="Fredoka", size=60, bold=False)
+    text(ctx, "situationship", 320, 300, INK, a=g, face="Fredoka", size=130)
+    text(ctx, "noun", 320, 370, GREY, a=g, face="Fredoka", size=44, bold=False)
+    text(ctx, "1. more than friends.", 320, 480, INK, a=k_(t, d * 0.6), face="Fredoka", size=60, bold=False)
+    text(ctx, "2. less than anything you can name.", 320, 570, INK, a=k_(t, d * 0.75), face="Fredoka", size=60, bold=False)
     a = Char("man", seed=140, skin=SKINS[1], body=SKYB, scale=0.6)
     b = Char("woman", seed=141, skin=SKINS[0], body=ROSE, hair_style="long", scale=0.6)
     close = 120 * ease_in_out(clamp(t / (d * 0.5)))
-    a.draw(ctx, t, 1340 - 130 + close * 0.6, 1060, 1, "idle", look=(1, 0), mouth="smile")
-    b.draw(ctx, t, 1620 + 130 - close * 0.6, 1060, -1, "idle", look=(1, 0), mouth="smile")
-    text(ctx, "?", 1480, 800 + 8 * math.sin(t * 4), CORAL, align="center", face="Bebas Neue", size=120, bold=False)
+    moving = t < d * 0.5
+    cyc = gait_cycle(a, 72, d * 0.5)
+    a.draw(ctx, t, 1340 - 130 + close * 0.6, 1060, 1, "walk" if moving else "idle", look=(1, 0), mouth="smile",
+           stride=close * 0.6, cycle=cyc)
+    b.draw(ctx, t, 1620 + 130 - close * 0.6, 1060, -1, "walk" if moving else "idle", look=(1, 0), mouth="smile",
+           stride=close * 0.6, cycle=cyc)
+    text(ctx, "?", 1480, 840 + 8 * math.sin(t * 4), CORAL, align="center", face="Bebas Neue", size=120, bold=False)
 
 
 @shot("f13")
@@ -2670,8 +2681,7 @@ def f14(ctx, t, d):
     # a tightrope; the safety net below has been cut away
     line(ctx, [(-20, 620), (W + 20, 620)], 9, WHITE)
     c = Char("woman", seed=150, skin=SKINS[2], body=AMBER, hair_style="pony", scale=0.72)
-    x = 500 + 700 * ease_in_out(clamp(t / d))
-    c.draw(ctx, t, x, 620, 1, "arms_up", look=(1, 1), mouth="grit", fear=0.8, lean=0.08 * math.sin(t * 3))
+    x = walk(c, ctx, t, d, 500, 1200, 620, action="balance", look=(1, 1), mouth="grit", fear=0.8, lean=0.08 * math.sin(t * 3))
     heart(ctx, x + 120, 200 + 8 * math.sin(t * 5), 0.4, CORAL)
     for sx in (-1, 1):
         px = 960 + sx * 620
@@ -2925,9 +2935,10 @@ def h1b(ctx, t, d):
         bench(ctx, t, 1500, 900)
         JUDGE.draw(ctx, t, 1500, 840, -1, "hold", look=(1, 0), mouth="oh", brow="up", prop="gavel")
         g = ease_out(clamp(t / 0.9))
-        DEF.draw(ctx, t, 300 + 360 * g, 900, 1, "walk" if g < 1 else "point", look=(1, 0), mouth="smile", prop="book" if g < 1 else None)
+        DEF.draw(ctx, t, 300 + 360 * g, 900, 1, "walk" if g < 1 else "point", look=(1, 0), mouth="smile", prop="book" if g < 1 else None,
+                 stride=360 * g, cycle=gait_cycle(DEF, 360, 0.9))
         spotlight(ctx, 660, 890, 300, (660, -60), CREAM, 0.16 * g)
-    big(ctx, t, "THE DEFENCE", 760, 250, 170, MINT, d * 0.4)
+    big(ctx, t, "THE DEFENCE", 700, 1030, 150, MINT, d * 0.4)
 
 
 @shot("h2")
@@ -3067,7 +3078,7 @@ def h8(ctx, t, d):
     for k in range(3):
         c = Char(["woman", "man", "woman"][k], seed=190 + k, skin=SKINS[(k * 2) % 5], scale=0.72, body=[CORAL, MINT, GOLD][k],
                  hair_style=["pony", "short", "bob"][k])
-        x = walk(c, ctx, t + k, d, 100 + k * 520, 420 + k * 520, 900, mouth="smile", prop="book")
+        x = walk(c, ctx, t, d, 100 + k * 520, 420 + k * 520, 900, mouth="smile", prop="book", phase=k * 2.1)
     card(ctx, 520, 140, 900, 120, INK, 26)
     label(ctx, "EXHIBIT 3: TALK TO STRANGERS", 520, 172, 76, MINT, face="Bebas Neue", bold=False, shadow=False)
 
@@ -3145,22 +3156,21 @@ def h11(ctx, t, d):
     ctx.fill()
     line(ctx, [(-10, 900), (W + 10, 900)], 8, INK)
     # the gym lights are on now; the weights are tiny and say "hi"
-    rrect(ctx, 560, 110, 800, 150, 20)
+    rrect(ctx, 560, 40, 800, 140, 20)
     fillstroke(ctx, INK, 8)
-    label(ctx, "LOVE GYM", 960, 228, 130, CORAL, face="Bebas Neue", bold=False, shadow=False)
-    glowc(ctx, 960, 180, 700, CORAL, 0.25)
-    lift = abs(math.sin(t * 3))
-    DAN.draw(ctx, t, 760, 900, 1, "arms_up" if lift > 0.5 else "hold", look=(1, 0), mouth="grin")
-    dumbbell(ctx, 790, 560 - 180 * lift, 0.55, MINT, "hi")
-    MAYA.draw(ctx, t + 0.5, 1180, 900, -1, "arms_up" if lift < 0.5 else "hold", look=(1, 0), mouth="grin")
-    dumbbell(ctx, 1150, 560 - 180 * (1 - lift), 0.55, AMBER, "hi")
+    label(ctx, "LOVE GYM", 960, 152, 124, CORAL, face="Bebas Neue", bold=False, shadow=False)
+    glowc(ctx, 960, 110, 700, CORAL, 0.25)
+    lift = 0.5 - 0.5 * math.cos(t * 3)
+    DAN.draw(ctx, t, 600, 900, 1, "press", look=(1, -0.3 * lift), mouth="grin", lift=lift, prop=("dumbbell", MINT, "hi"))
+    MAYA.draw(ctx, t + 0.5, 1320, 900, -1, "press", look=(1, -0.3 * (1 - lift)), mouth="grin", lift=1 - lift,
+              prop=("dumbbell", AMBER, "hi"))
     n = int(t * 3 / math.pi * 2)
     label(ctx, f"REPS: {n}", 960, 1020, 90, WHITE, face="Bebas Neue", bold=False)
 
 
 @shot("h12")
 def h12(ctx, t, d):
-    with cam(ctx, t, d, 1.5, 1.6, (380, 560), (400, 550)):
+    with cam(ctx, t, d, 1.35, 1.45, (740, 500), (745, 495)):
         cafe(ctx, t, True)
         BAR.draw(ctx, t, 330, 850, 1, "hold", look=(1, 0), mouth="grin", prop="cup", blush=0.5 if t > 1 else 0)
         rrect(ctx, -40, 560, 520, 300, 12)
@@ -3171,8 +3181,8 @@ def h12(ctx, t, d):
         fillstroke(ctx, WHITE, 4)
         text(ctx, "SAM", 336, 626, INK, align="center", face="Bebas Neue", size=30, bold=False)
         DAN.draw(ctx, t, 760, 850, -1, "wave", look=(1, 0), mouth="talk")
-    bubble(ctx, 1380, 300, 520, 130, WHITE, -1)
-    label(ctx, "Thanks, Sam!", 1380, 324, 64, INK, shadow=False)
+    bubble(ctx, 1420, 300, 440, 120, WHITE, -1)
+    label(ctx, "Thanks, Sam!", 1420, 322, 60, INK, shadow=False)
 
 
 @shot("h12", 1)
@@ -3192,10 +3202,11 @@ def h12b(ctx, t, d):
     g = clamp((t - d * 0.45) / (d * 0.5))
     if g <= 0:
         DAN.draw(ctx, t, 860, 900, 1, "talk", look=(1, 0), mouth="talk")
-        bubble(ctx, 700, 250, 560, 120, WHITE, 1)
-        label(ctx, "What are you reading?", 700, 272, 50, INK, shadow=False)
+        bubble(ctx, 1180, 170, 560, 120, WHITE, -1)
+        label(ctx, "What are you reading?", 1180, 192, 50, INK, shadow=False)
     else:
-        DAN.draw(ctx, t, 860 - 620 * g, 900, -1, "walk", look=(1, 0), mouth="grin")
+        DAN.draw(ctx, t, 860 - 620 * g, 900, -1, "walk", look=(1, 0), mouth="grin",
+                 stride=620 * g, cycle=gait_cycle(DAN, 620, d * 0.5))
     stamp(ctx, t, "THEN WALK AWAY", 520, 1000, d * 0.55, MINT, 90, -0.03)
 
 
@@ -3268,7 +3279,7 @@ def k1(ctx, t, d):
 
 @shot("k1", 1)
 def k1b(ctx, t, d):
-    with cam(ctx, t, d, 2.2, 2.5, (1470, 560), (1460, 570)):
+    with cam(ctx, t, d, 1.9, 2.1, (1470, 520), (1460, 525)):
         cafe_eve(ctx, t)
     label(ctx, "last chapter", 1300, 930, 56, WHITE, a=k_(t, 0.4))
 
@@ -3337,7 +3348,7 @@ def k4b(ctx, t, d):
 @shot("k5")
 def k5(ctx, t, d):
     g = ease_in_out(clamp(t / 0.9))
-    with cam(ctx, t, d, 2.0, 2.2, (800, 600), (800, 590)):
+    with cam(ctx, t, d, 1.6, 1.75, (820, 500), (820, 495)):
         cafe_eve(ctx, t, dan_kw=dict(action="reach", look=(0.3, 1), mouth="flat"))
         # lid coming down
         ctx.save()
@@ -3400,18 +3411,18 @@ def k6(ctx, t, d):
 
 @shot("k7")
 def k7(ctx, t, d):
-    with cam(ctx, t, d, 1.45, 1.6, (1380, 520), (1400, 510)):
+    with cam(ctx, t, d, 1.3, 1.4, (1350, 470), (1360, 470)):
         cafe(ctx, t, True, counter=False)
         chair(ctx, 1560, 850, -1)
         MAYA.draw(ctx, t, 1530, 850, -1, "read", look=(1, -0.5) if t > 1.2 else (1, 1), mouth="flat" if t < 1.2 else "oh", prop="book", seat=True, hp=True,
                   brow="up" if t > 1.2 else None)
         table(ctx, 1380, 700, 240)
-        DAN.draw(ctx, t, 1130, 850, 1, "wave" if t < 1.0 else "talk", look=(1, 0), mouth="talk", blush=1.0, fear=0.3)
+        DAN.draw(ctx, t, 1130, 850, 1, "wave" if t < 1.0 else "shrug", look=(1, 0), mouth="talk", blush=1.0, fear=0.3)
         ctx.rectangle(-200, -200, W + 400, H + 400)
         rgba(ctx, hexc("FF9E6B"), 0.16)
         ctx.fill()
-    bubble(ctx, 520, 250, 620, 140, WHITE, 1)
-    label(ctx, "Hi. Sorry." if t < d * 0.4 else "Is that book any good?", 520, 276, 58, INK, shadow=False)
+    bubble(ctx, 1020, 120, 640, 130, WHITE, -1)
+    label(ctx, "Hi. Sorry." if t < d * 0.4 else "Is that book any good?", 1020, 142, 56, INK, shadow=False)
 
 
 @shot("k8")
@@ -3440,9 +3451,9 @@ def k9(ctx, t, d):
         rgba(ctx, hexc("FF9E6B"), 0.16)
         ctx.fill()
     # her answer is taped over
-    bubble(ctx, 1380, 230, 620, 170, WHITE, 1)
+    bubble(ctx, 1500, 130, 620, 170, WHITE, 1)
     ctx.save()
-    ctx.translate(1380, 230)
+    ctx.translate(1500, 130)
     ctx.rotate(-0.05)
     rrect(ctx, -280, -46, 560, 92, 6)
     fillstroke(ctx, INK, 5)
@@ -3482,26 +3493,45 @@ def k11(ctx, t, d):
 
 @shot("k12")
 def k12(ctx, t, d):
-    # a football pitch at dusk; the bench is empty because he is ON the field
+    # a football pitch at dusk; the bench is empty because he is ON the field.
+    # The camera runs with him: the pitch slides past, so his feet stay locked to the grass.
     grad(ctx, hexc("FF9E6B"), hexc("5B4B8A"))
     ctx.rectangle(-10, 620, W + 20, 500)
     rgba(ctx, hexc("3F8F5F"))
     ctx.fill()
     line(ctx, [(-10, 620), (W + 10, 620)], 8, INK)
-    ellipse(ctx, 960, 860, 300, 90)
+    ox = 430 * t                                   # how far the camera has travelled
+    sx = 420 + 100 * ease_in_out(clamp(t / d))     # his position on screen
+    def wx(x):
+        return x - ox
+    # stripes mown into the grass (they move with the ground)
+    for k in range(-1, 12):
+        x0 = wx(k * 360)
+        if -400 < x0 < W + 400:
+            ctx.new_path()
+            ctx.move_to(x0, 620)
+            ctx.line_to(x0 + 180, 620)
+            ctx.line_to(x0 + 180 + 120, H)
+            ctx.line_to(x0 + 120, H)
+            ctx.close_path()
+            rgba(ctx, hexc("47A06A"), 0.55)
+            ctx.fill()
+    ellipse(ctx, wx(960), 860, 300, 90)
     ctx.set_line_width(8)
     rgba(ctx, WHITE, 0.8)
     ctx.stroke()
-    line(ctx, [(960, 620), (960, H)], 8, WHITE, 0.8)
-    rrect(ctx, 120, 700, 420, 30, 8)
+    line(ctx, [(wx(960), 620), (wx(960), H)], 8, WHITE, 0.8)
+    rrect(ctx, 120 - ox, 700, 420, 30, 8)
     fillstroke(ctx, WOOD, 7)
     g = Char("man", seed=71, skin=SKINS[2], body=MINT, scale=0.9)
-    x = walk(g, ctx, t, d, 520, 1040, 900, action="run", mouth="grin")
+    travelled = ox + (sx - 420)
+    g.draw(ctx, t, sx, 900, 1, "run", look=(1, 0), mouth="grin",
+           stride=travelled, cycle=gait_cycle(g, 430 + 100 / d, 1.0, "run"))
     # scoreboard: lost, and smiling
     card(ctx, 1500, 260, 560, 280, INK, 20)
     label(ctx, "RESULT", 1500, 220, 60, GREY, face="Bebas Neue", bold=False, shadow=False)
     label(ctx, "LOST 0 - 1", 1500, 320, 110, CORAL, face="Bebas Neue", bold=False, shadow=False)
-    stamp(ctx, t, "BUT HE PLAYED", 620, 250, d * 0.5, MINT, 120, -0.06)
+    stamp(ctx, t, "BUT HE PLAYED", 620, 150, d * 0.5, MINT, 120, -0.06)
 
 
 @shot("k13")
@@ -3575,7 +3605,7 @@ def k16b(ctx, t, d):
     glowc(ctx, 960, 540, 1100, AMBER, 0.6)
     rrect(ctx, 700, 160, 520, 840, 12)
     fillstroke(ctx, hexc("FFE9B8"), 12)
-    DAN_S.draw(ctx, t, 900, 1000, 1, "walk", look=(1, 0), mouth="smile")
+    walk(DAN_S, ctx, t, d, 700, 1000, 1000, mouth="smile")
     for k in range(12):
         an = k * TAU / 12 + t * 0.2
         line(ctx, [(960 + 480 * math.cos(an), 560 + 480 * math.sin(an)), (960 + 900 * math.cos(an), 560 + 900 * math.sin(an))], 26, AMBER, 0.12)
