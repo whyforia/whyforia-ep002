@@ -51,11 +51,26 @@ g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgba(0, 1, 0.96, 0.85, 0.
 c.set_source(g); c.fill()
 c.restore()
 big_char(c, S.DAN, 620, 1300, 1.55, facing=1, action="hold", look=(1, -0.2), mouth="sad", fear=0.7, blush=1.0, brow="sad")
-for k, col in enumerate((CORAL, GOLD, ROSE)):
-    fx, fy = 880 + k * 62, 560 - (30 if k == 1 else 0)
-    line(c, [(950, 780), (fx, fy)], 10, hexc("5FA777"))
-    circle(c, fx, fy, 46); fillstroke(c, col, 7)
-    circle(c, fx, fy, 15); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
+# the bouquet, held low on the stems, tilted toward her
+HX, HY = 915, 642                       # his hand
+tilt = 0.45                             # lean toward the woman (radians from vertical)
+base = (HX - 40 * math.sin(tilt), HY + 70)
+heads = []
+for k, (col, spread, ln) in enumerate(((CORAL, -0.22, 210), (GOLD, 0.0, 240), (ROSE, 0.22, 205))):
+    a_ = tilt + spread
+    tip = (HX + ln * math.sin(a_), HY - ln * math.cos(a_))
+    line(c, [base, (HX, HY), tip], 12, INK)
+    line(c, [base, (HX, HY), tip], 7, hexc("5FA777"))
+    heads.append((tip, col))
+for (fx, fy), col in heads:
+    circle(c, fx, fy, 44); fillstroke(c, col, 7)
+    circle(c, fx, fy, 14); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
+# leaves
+for sgn in (-1, 1):
+    c.save(); c.translate(HX + 50 * math.sin(tilt), HY - 70); c.rotate(tilt + sgn * 0.9)
+    c.new_path(); c.save(); c.scale(1, 0.4); c.arc(0, -40, 34, 0, 2 * math.pi); c.restore()
+    fillstroke(c, hexc("5FA777"), 5); c.restore()
+circle(c, HX, HY, 20); fillstroke(c, S.DAN.skin, 7)          # fist around the stems
 # top left: the judge behind his bench (chest up), mid-strike: gavel head on the sound block
 c.save(); c.translate(0, -160)          # the whole judge group sits high, in the top-left corner
 glowc(c, 200, 320, 300, AMBER, 0.25)
