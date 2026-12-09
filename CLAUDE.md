@@ -5,7 +5,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 ## 0. Episodul
 | | |
 |---|---|
-| Titlu de lucru | **Why Gen Z Stopped Dating** (titlul final îl alege proprietarul) |
+| Titlu (ales de proprietar, 9 dec 2026, 13:16) | **Why Gen Z Stopped Dating (It's Not What You Think)** |
 | Teză | Nu au renunțat la dragoste; fiecare pas a devenit prea scump: în bani, în curaj, în reputație. Spectatorul Gen Z trebuie să se simtă înțeles, nu certat |
 | Personaje | Dan și Maya, 24 de ani, același oraș; povestea de vineri seara, cafeneaua, „tribunalul” din capul lui Dan |
 | Fapte și surse | `research/ep002-facts.md` (S1–S22). Sursele doar în descriere, nu pe ecran |
