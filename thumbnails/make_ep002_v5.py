@@ -56,7 +56,22 @@ for k, col in enumerate((CORAL, GOLD, ROSE)):
     line(c, [(950, 780), (fx, fy)], 10, hexc("5FA777"))
     circle(c, fx, fy, 46); fillstroke(c, col, 7)
     circle(c, fx, fy, 15); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
-stamp(c, ["GUILTY", "OF TRYING"], 1440, 560, 170, -0.12)
+# a woman to his right, looking him up and down like he's embarrassing himself
+W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("2B1D2E"), hair_style="long")
+big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="point", look=(1, 0.35), mouth="smirk", brow="down")
+# her face: heavy-lidded, one eyebrow up, a one-sided smirk (the "really?" look)
+SK = hexc("C68B5E")
+for ex, ey in ((1443, 451), (1508, 451)):
+    c.save(); c.new_path(); c.rectangle(ex - 26, ey - 40, 52, 40); c.clip()
+    c.new_path(); c.arc(ex, ey + 2, 24, 0, 2 * math.pi); rgba(c, SK); c.fill()
+    c.restore()
+    line(c, [(ex - 20, ey + 1), (ex + 20, ey - 1)], 6, INK)
+line(c, [(1426, 412), (1446, 400), (1466, 408)], 7, INK)      # raised brow
+line(c, [(1494, 416), (1524, 418)], 7, INK)                   # flat brow
+c.new_path(); c.arc(1470, 492, 26, 0, 2 * math.pi); rgba(c, SK); c.fill()
+c.new_path(); c.move_to(1452, 494); c.curve_to(1466, 500, 1482, 496, 1496, 480)
+c.set_line_width(7); rgba(c, INK); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
+stamp(c, ["GUILTY", "OF TRYING"], 1110, 200, 130, -0.1)
 paths.append(save(s, "ep002_thumb_K_flowers.png"))
 
 prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 360 + 230)
