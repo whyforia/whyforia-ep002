@@ -95,20 +95,36 @@ circle(c, hd[0], hd[1], 17); fillstroke(c, S.JUDGE.skin, 6)
 for an in (-0.75, -1.25, -1.9, -2.45, -2.95):
     line(c, [(418 + 66 * math.cos(an), 432 + 50 * math.sin(an)), (418 + 92 * math.cos(an), 432 + 78 * math.sin(an))], 8, AMBER)
 c.restore()
+# the audience: cinema rows on the right edge, faces above the seat backs, all watching him
+rows = [(1660, 330, 0.40), (1690, 560, 0.48), (1720, 820, 0.56)]      # x start, feet y, scale
+for r, (x0, fy, sc) in enumerate(rows):
+    xs = [x0 + k * (285 * sc) for k in range(5) if x0 + k * (285 * sc) < 2000]
+    for k, x in enumerate(xs):
+        p_ = S.Char(["man", "woman"][(k + r) % 2], seed=300 + r * 10 + k, skin=S.SKINS[(k * 2 + r) % 5],
+                    body=[hexc("8E8AA3"), hexc("C9B6FF"), hexc("9BB7D4"), hexc("E8D3A8")][(k + r) % 4],
+                    hair_style=["short", "bob", "side", "pony", "short"][(k + 2 * r) % 5])
+        big_char(c, p_, x, fy, sc, facing=-1, action="idle", look=(1, 0.1),
+                 mouth=["oh", "sad", "open", "sad"][(k + r) % 4], brow=["up", "sad", "up", "sad"][(k + r) % 4],
+                 fear=0.6 if (k + r) % 2 == 0 else 0.2)
+    top = fy - 360 * sc                                   # seat backs start at chest height...
+    bot = (rows[r + 1][1] - 360 * rows[r + 1][2] + 40) if r + 1 < len(rows) else 1100   # ...and run down to the next row
+    for x in xs:
+        rrect(c, x - 140 * sc, top, 280 * sc, bot - top, 40 * sc)
+        fillstroke(c, mix(hexc("9B2C3B"), hexc("14122A"), 0.15 * (2 - r)), 6)
 # a woman to his right, looking him up and down like he's embarrassing himself
 W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("A0522D"), hair_style="pony")
-big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="idle", look=(1, 0.35), mouth="smirk", blush=0.6)
+big_char(c, W_, 1430, 1300, 1.5, facing=-1, action="idle", look=(1, 0.35), mouth="smirk", blush=0.6)
 # her face: heavy-lidded, one eyebrow up, a one-sided smirk (the "really?" look)
 SK = hexc("C68B5E")
-for ex, ey in ((1443, 451), (1508, 451)):
+for ex, ey in ((1373, 451), (1438, 451)):
     c.save(); c.new_path(); c.rectangle(ex - 26, ey - 40, 52, 40); c.clip()
     c.new_path(); c.arc(ex, ey + 2, 24, 0, 2 * math.pi); rgba(c, SK); c.fill()
     c.restore()
     line(c, [(ex - 20, ey + 1), (ex + 20, ey - 1)], 6, INK)
-line(c, [(1426, 412), (1446, 400), (1466, 408)], 7, INK)      # raised brow
-line(c, [(1494, 416), (1524, 418)], 7, INK)                   # flat brow
-c.new_path(); c.arc(1470, 492, 26, 0, 2 * math.pi); rgba(c, SK); c.fill()
-c.new_path(); c.move_to(1452, 494); c.curve_to(1466, 500, 1482, 496, 1496, 480)
+line(c, [(1356, 412), (1376, 400), (1396, 408)], 7, INK)      # raised brow
+line(c, [(1424, 416), (1454, 418)], 7, INK)                   # flat brow
+c.new_path(); c.arc(1400, 492, 26, 0, 2 * math.pi); rgba(c, SK); c.fill()
+c.new_path(); c.move_to(1382, 494); c.curve_to(1396, 500, 1412, 496, 1426, 480)
 c.set_line_width(7); rgba(c, INK); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
 # the verdict comes out of the judge's mouth
 bx, by, bw, bh = 1060, 170, 680, 270
