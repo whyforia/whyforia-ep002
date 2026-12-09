@@ -56,13 +56,18 @@ for k, col in enumerate((CORAL, GOLD, ROSE)):
     line(c, [(950, 780), (fx, fy)], 10, hexc("5FA777"))
     circle(c, fx, fy, 46); fillstroke(c, col, 7)
     circle(c, fx, fy, 15); fillstroke(c, GOLD if col != GOLD else CREAM, 4)
-# top left, small: the judge bangs his gavel behind a little bench
-big_char(c, S.JUDGE, 230, 560, 0.75, facing=1, action="point", look=(1, 0.2), mouth="open", brow="down", prop="gavel")
-rrect(c, 70, 430, 330, 170, 10); fillstroke(c, hexc("6B4423"), 7)
-rrect(c, 55, 412, 360, 34, 8); fillstroke(c, hexc("8A5632"), 7)
-for k in range(3):   # impact lines where the gavel lands
-    an = -1.4 + k * 0.5
-    line(c, [(345 + 55 * math.cos(an), 95 + 55 * math.sin(an)), (345 + 95 * math.cos(an), 95 + 95 * math.sin(an))], 7, AMBER)
+# top left, small: only the judge's head shows above the bench; the gavel hits the bench top
+big_char(c, S.JUDGE, 170, 780, 0.75, facing=1, action="idle", look=(1, 0.3), mouth="open", brow="down")
+rrect(c, 20, 425, 380, 420, 10); fillstroke(c, hexc("6B4423"), 7)
+rrect(c, 0, 400, 420, 38, 8); fillstroke(c, hexc("8A5632"), 7)
+gx, gy = 360, 400                                   # where the gavel lands
+line(c, [(215, 404), (345, 300)], 26, INK)          # sleeve over the bench edge
+line(c, [(215, 404), (345, 300)], 16, hexc("1E1B2E"))
+line(c, [(gx, gy - 40), (352, 300)], 11, hexc("8A5632"))   # handle
+circle(c, 349, 300, 16); fillstroke(c, S.JUDGE.skin, 6)    # hand
+rrect(c, gx - 48, gy - 48, 96, 46, 9); fillstroke(c, hexc("B77B4B"), 6)  # head, flat on the bench
+for an in (math.pi * 0.98, math.pi * 1.22, math.pi * 1.78, math.pi * 0.02):
+    line(c, [(gx + 70 * math.cos(an), gy - 22 + 55 * math.sin(an)), (gx + 105 * math.cos(an), gy - 22 + 85 * math.sin(an))], 7, AMBER)
 # a woman to his right, looking him up and down like he's embarrassing himself
 W_ = S.Char("woman", seed=231, skin=hexc("C68B5E"), body=hexc("C9B6FF"), hair=hexc("A0522D"), hair_style="pony")
 big_char(c, W_, 1500, 1300, 1.5, facing=-1, action="idle", look=(1, 0.35), mouth="smirk", blush=0.6)
