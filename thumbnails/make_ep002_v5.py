@@ -65,9 +65,6 @@ sh, el, hd = (205, 412), (285, 445), (345, 392)          # shoulder, elbow, hand
 line(c, [sh, el, hd], 30, INK); line(c, [sh, el, hd], 20, ROBE)
 rrect(c, 0, 470, 450, 420, 10); fillstroke(c, hexc("6B4423"), 7)          # bench front
 rrect(c, -20, 452, 490, 36, 8); fillstroke(c, hexc("8A5632"), 7)          # bench top
-# the swing: two faint arcs showing where the gavel came from
-for r_, a_ in ((95, 0.45), (120, 0.3)):
-    c.new_path(); c.arc(345, 392, r_, -1.9, -0.15); c.set_line_width(6); rgba(c, WHITE, a_); c.stroke()
 # sound block on the bench
 c.new_path(); c.save(); c.translate(418, 452); c.scale(1, 0.32); c.arc(0, 0, 52, 0, 2 * math.pi); c.restore()
 fillstroke(c, hexc("B77B4B"), 6)
@@ -98,7 +95,15 @@ line(c, [(1494, 416), (1524, 418)], 7, INK)                   # flat brow
 c.new_path(); c.arc(1470, 492, 26, 0, 2 * math.pi); rgba(c, SK); c.fill()
 c.new_path(); c.move_to(1452, 494); c.curve_to(1466, 500, 1482, 496, 1496, 480)
 c.set_line_width(7); rgba(c, INK); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
-stamp(c, ["GUILTY", "OF TRYING"], 1110, 200, 130, -0.1)
+# the verdict comes out of the judge's mouth
+bx, by, bw, bh = 1060, 170, 680, 270
+c.new_path(); c.move_to(bx - bw / 2 + 30, by - 70); c.line_to(285, 180); c.line_to(bx - bw / 2 + 30, by - 10); c.close_path()
+fillstroke(c, WHITE, 9)
+rrect(c, bx - bw / 2, by - bh / 2, bw, bh, 60); fillstroke(c, WHITE, 9)
+c.new_path(); c.move_to(bx - bw / 2 + 4, by - 66); c.line_to(bx - bw / 2 + 4, by - 14); c.line_to(bx - bw / 2 + 40, by - 14); c.line_to(bx - bw / 2 + 40, by - 66); c.close_path()
+rgba(c, WHITE); c.fill()
+text(c, "GUILTY", bx, by - 8, CORAL, align="center", face="Bebas Neue", size=135, bold=False)
+text(c, "OF TRYING!", bx, by + 105, CORAL, align="center", face="Bebas Neue", size=110, bold=False)
 paths.append(save(s, "ep002_thumb_K_flowers.png"))
 
 prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 360 + 230)
