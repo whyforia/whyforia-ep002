@@ -3,7 +3,7 @@
 ## Title (chosen by the owner, 9 Dec 2026)
 **Why Gen Z Stopped Dating (It's Not What You Think)**
 
-Thumbnails (drawn in code): `thumbnails/ep002/ep002_thumb_A.png` "BOTH TOO SCARED", `_B` "86% STILL WANT IT",
+Thumbnail (chosen by the owner, 9 Dec 2026, 13:56): **K** `thumbnails/ep002/ep002_thumb_K_flowers.png` — Dan with flowers under a spotlight, red stamp "GUILTY OF TRYING".
 `_C` "HE NEVER ASKED". The owner picks one.
 
 ## Description
